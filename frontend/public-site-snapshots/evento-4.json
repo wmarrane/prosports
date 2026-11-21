@@ -7,7 +7,7 @@
   "local": ".",
   "data": "2026-09-30T20:46:00.000Z",
   "organizador": null,
-  "publicadoEm": "2026-11-21T19:36:03.089Z",
+  "publicadoEm": "2026-11-21T19:38:03.531Z",
   "dataInicio": null,
   "dataFim": null,
   "boletins": [],
@@ -192,8 +192,8 @@
       "nome": "Handebol Masculino",
       "grupo": null,
       "tipo": "grupos",
-      "status": "aguardando",
-      "seed": null,
+      "status": "sorteado",
+      "seed": "8da18187ec36c0ef",
       "anfitriaoId": 613,
       "participantes": [
         {
@@ -301,8 +301,52 @@
           "posicao": 8
         }
       ],
-      "cabecasPids": [],
-      "resultado": null,
+      "cabecasPids": [
+        49,
+        189,
+        285,
+        613
+      ],
+      "resultado": {
+        "grupos": [
+          {
+            "letra": "A",
+            "participantes": [
+              49,
+              603,
+              64,
+              391
+            ]
+          },
+          {
+            "letra": "B",
+            "participantes": [
+              189,
+              352,
+              87,
+              491
+            ]
+          },
+          {
+            "letra": "C",
+            "participantes": [
+              285,
+              586,
+              313
+            ]
+          },
+          {
+            "letra": "D",
+            "participantes": [
+              613,
+              609,
+              425
+            ]
+          }
+        ],
+        "regra_id": 274,
+        "classificados_por_grupo": 2
+      },
       "mensagens_inscritos": [
         {
           "max": 5,
