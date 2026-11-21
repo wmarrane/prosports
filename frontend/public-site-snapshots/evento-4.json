@@ -1,0 +1,285 @@
+{
+  "id": 4,
+  "nome": "Copa de Handebol de Tietê",
+  "status": "pronto",
+  "competicao": "Copa de Handebol",
+  "cidade": "Tietê",
+  "local": ".",
+  "data": "2026-09-30T20:46:00.000Z",
+  "organizador": null,
+  "publicadoEm": "2026-11-21T19:03:13.859Z",
+  "dataInicio": null,
+  "dataFim": null,
+  "boletins": [],
+  "modalidades": [
+    {
+      "id": 181,
+      "nome": "Handebol Feminino",
+      "grupo": null,
+      "tipo": "grupos",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 613,
+      "participantes": [
+        {
+          "id": 613,
+          "nome": "Tietê",
+          "subtitulo": null
+        },
+        {
+          "id": 87,
+          "nome": "Botucatu",
+          "subtitulo": null
+        },
+        {
+          "id": 215,
+          "nome": "Guarujá",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        },
+        {
+          "id": 285,
+          "nome": "Jales",
+          "subtitulo": null
+        },
+        {
+          "id": 297,
+          "nome": "Jundiaí",
+          "subtitulo": null
+        },
+        {
+          "id": 425,
+          "nome": "Pereira Barreto",
+          "subtitulo": null
+        },
+        {
+          "id": 482,
+          "nome": "Restinga",
+          "subtitulo": null
+        },
+        {
+          "id": 491,
+          "nome": "Ribeirão Preto",
+          "subtitulo": null
+        },
+        {
+          "id": 551,
+          "nome": "São Carlos",
+          "subtitulo": null
+        },
+        {
+          "id": 562,
+          "nome": "São José dos Campos",
+          "subtitulo": null
+        },
+        {
+          "id": 216,
+          "nome": "Guarulhos",
+          "subtitulo": null
+        },
+        {
+          "id": 609,
+          "nome": "Taubaté",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 609,
+          "posicao": 1
+        },
+        {
+          "participanteId": 562,
+          "posicao": 2
+        },
+        {
+          "participanteId": 297,
+          "posicao": 3
+        },
+        {
+          "participanteId": 482,
+          "posicao": 4
+        },
+        {
+          "participanteId": 352,
+          "posicao": 5
+        },
+        {
+          "participanteId": 285,
+          "posicao": 6
+        },
+        {
+          "participanteId": 87,
+          "posicao": 7
+        },
+        {
+          "participanteId": 194,
+          "posicao": 8
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 5,
+          "min": 3,
+          "mensagem": "Turno único",
+          "pular_sorteio": true
+        },
+        {
+          "max": 2,
+          "min": 2,
+          "mensagem": "Melhor de 3 partidas",
+          "pular_sorteio": true
+        },
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 180,
+      "nome": "Handebol Masculino",
+      "grupo": null,
+      "tipo": "grupos",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 613,
+      "participantes": [
+        {
+          "id": 603,
+          "nome": "Taquaritinga",
+          "subtitulo": null
+        },
+        {
+          "id": 49,
+          "nome": "Atibaia",
+          "subtitulo": null
+        },
+        {
+          "id": 613,
+          "nome": "Tietê",
+          "subtitulo": null
+        },
+        {
+          "id": 64,
+          "nome": "Barretos",
+          "subtitulo": null
+        },
+        {
+          "id": 87,
+          "nome": "Botucatu",
+          "subtitulo": null
+        },
+        {
+          "id": 189,
+          "nome": "Franca",
+          "subtitulo": null
+        },
+        {
+          "id": 285,
+          "nome": "Jales",
+          "subtitulo": null
+        },
+        {
+          "id": 313,
+          "nome": "Lucélia",
+          "subtitulo": null
+        },
+        {
+          "id": 352,
+          "nome": "Mongaguá",
+          "subtitulo": null
+        },
+        {
+          "id": 391,
+          "nome": "Osasco",
+          "subtitulo": null
+        },
+        {
+          "id": 425,
+          "nome": "Pereira Barreto",
+          "subtitulo": null
+        },
+        {
+          "id": 491,
+          "nome": "Ribeirão Preto",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        },
+        {
+          "id": 609,
+          "nome": "Taubaté",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 49,
+          "posicao": 1
+        },
+        {
+          "participanteId": 189,
+          "posicao": 2
+        },
+        {
+          "participanteId": 285,
+          "posicao": 3
+        },
+        {
+          "participanteId": 313,
+          "posicao": 4
+        },
+        {
+          "participanteId": 609,
+          "posicao": 5
+        },
+        {
+          "participanteId": 64,
+          "posicao": 6
+        },
+        {
+          "participanteId": 491,
+          "posicao": 7
+        },
+        {
+          "participanteId": 352,
+          "posicao": 8
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 5,
+          "min": 3,
+          "mensagem": "Turno único",
+          "pular_sorteio": true
+        },
+        {
+          "max": 2,
+          "min": 2,
+          "mensagem": "Melhor de 3 partidas",
+          "pular_sorteio": true
+        },
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    }
+  ]
+}
