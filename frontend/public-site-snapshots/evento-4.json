@@ -7,7 +7,7 @@
   "local": ".",
   "data": "2026-09-30T20:46:00.000Z",
   "organizador": null,
-  "publicadoEm": "2026-11-21T19:03:13.859Z",
+  "publicadoEm": "2026-11-21T19:36:03.089Z",
   "dataInicio": null,
   "dataFim": null,
   "boletins": [],
@@ -17,8 +17,8 @@
       "nome": "Handebol Feminino",
       "grupo": null,
       "tipo": "grupos",
-      "status": "aguardando",
-      "seed": null,
+      "status": "sorteado",
+      "seed": "0198489c5cec7280",
       "anfitriaoId": 613,
       "participantes": [
         {
@@ -121,8 +121,51 @@
           "posicao": 8
         }
       ],
-      "cabecasPids": [],
-      "resultado": null,
+      "cabecasPids": [
+        609,
+        562,
+        297,
+        613
+      ],
+      "resultado": {
+        "grupos": [
+          {
+            "letra": "A",
+            "participantes": [
+              609,
+              586,
+              216
+            ]
+          },
+          {
+            "letra": "B",
+            "participantes": [
+              562,
+              87,
+              215,
+              285
+            ]
+          },
+          {
+            "letra": "C",
+            "participantes": [
+              297,
+              491,
+              551
+            ]
+          },
+          {
+            "letra": "D",
+            "participantes": [
+              613,
+              482,
+              425
+            ]
+          }
+        ],
+        "regra_id": 273,
+        "classificados_por_grupo": 2
+      },
       "mensagens_inscritos": [
         {
           "max": 5,
