@@ -1,0 +1,6111 @@
+{
+  "id": 22,
+  "nome": "28º Jogos da Melhor Idade de Tupã - Final Estadual",
+  "status": "pronto",
+  "competicao": "Final Estadual da Melhor Idade",
+  "cidade": "Tupã",
+  "local": ".",
+  "data": "2026-12-10T18:00:00.000Z",
+  "organizador": ".",
+  "publicadoEm": "2026-12-09T18:16:44.893Z",
+  "dataInicio": null,
+  "dataFim": null,
+  "boletins": [],
+  "modalidades": [
+    {
+      "id": 392,
+      "nome": "Atletismo Feminino Cat. A",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 33,
+          "nome": "Araçatuba",
+          "subtitulo": null
+        },
+        {
+          "id": 2,
+          "nome": "Adamantina",
+          "subtitulo": null
+        },
+        {
+          "id": 75,
+          "nome": "Birigui",
+          "subtitulo": null
+        },
+        {
+          "id": 110,
+          "nome": "Campinas",
+          "subtitulo": null
+        },
+        {
+          "id": 210,
+          "nome": "Guararapes",
+          "subtitulo": null
+        },
+        {
+          "id": 297,
+          "nome": "Jundiaí",
+          "subtitulo": null
+        },
+        {
+          "id": 307,
+          "nome": "Limeira",
+          "subtitulo": null
+        },
+        {
+          "id": 401,
+          "nome": "Palmital",
+          "subtitulo": null
+        },
+        {
+          "id": 417,
+          "nome": "Pederneiras",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 491,
+          "nome": "Ribeirão Preto",
+          "subtitulo": null
+        },
+        {
+          "id": 503,
+          "nome": "Rubinéia",
+          "subtitulo": null
+        },
+        {
+          "id": 581,
+          "nome": "Sertãozinho",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        },
+        {
+          "id": 593,
+          "nome": "Taboão da Serra",
+          "subtitulo": null
+        },
+        {
+          "id": 633,
+          "nome": "Valinhos",
+          "subtitulo": null
+        },
+        {
+          "id": 76,
+          "nome": "Biritiba Mirim",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 390,
+      "nome": "Atletismo Feminino Cat. B",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 33,
+          "nome": "Araçatuba",
+          "subtitulo": null
+        },
+        {
+          "id": 17,
+          "nome": "Álvares Machado",
+          "subtitulo": null
+        },
+        {
+          "id": 87,
+          "nome": "Botucatu",
+          "subtitulo": null
+        },
+        {
+          "id": 88,
+          "nome": "Bragança Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 122,
+          "nome": "Caraguatatuba",
+          "subtitulo": null
+        },
+        {
+          "id": 162,
+          "nome": "Dracena",
+          "subtitulo": null
+        },
+        {
+          "id": 216,
+          "nome": "Guarulhos",
+          "subtitulo": null
+        },
+        {
+          "id": 309,
+          "nome": "Lins",
+          "subtitulo": null
+        },
+        {
+          "id": 330,
+          "nome": "Marília",
+          "subtitulo": null
+        },
+        {
+          "id": 417,
+          "nome": "Pederneiras",
+          "subtitulo": null
+        },
+        {
+          "id": 431,
+          "nome": "Pindamonhangaba",
+          "subtitulo": null
+        },
+        {
+          "id": 467,
+          "nome": "Presidente Epitácio",
+          "subtitulo": null
+        },
+        {
+          "id": 491,
+          "nome": "Ribeirão Preto",
+          "subtitulo": null
+        },
+        {
+          "id": 567,
+          "nome": "São Paulo",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        },
+        {
+          "id": 599,
+          "nome": "Tanabi",
+          "subtitulo": null
+        },
+        {
+          "id": 600,
+          "nome": "Tapiraí",
+          "subtitulo": null
+        },
+        {
+          "id": 621,
+          "nome": "Tupã",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 391,
+      "nome": "Atletismo Feminino Cat. C",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 354,
+          "nome": "Monte Alto",
+          "subtitulo": null
+        },
+        {
+          "id": 48,
+          "nome": "Assis",
+          "subtitulo": null
+        },
+        {
+          "id": 67,
+          "nome": "Bastos",
+          "subtitulo": null
+        },
+        {
+          "id": 73,
+          "nome": "Bertioga",
+          "subtitulo": null
+        },
+        {
+          "id": 99,
+          "nome": "Cachoeira Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 110,
+          "nome": "Campinas",
+          "subtitulo": null
+        },
+        {
+          "id": 122,
+          "nome": "Caraguatatuba",
+          "subtitulo": null
+        },
+        {
+          "id": 269,
+          "nome": "Itararé",
+          "subtitulo": null
+        },
+        {
+          "id": 401,
+          "nome": "Palmital",
+          "subtitulo": null
+        },
+        {
+          "id": 412,
+          "nome": "Patrocínio Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 448,
+          "nome": "Poá",
+          "subtitulo": null
+        },
+        {
+          "id": 491,
+          "nome": "Ribeirão Preto",
+          "subtitulo": null
+        },
+        {
+          "id": 503,
+          "nome": "Rubinéia",
+          "subtitulo": null
+        },
+        {
+          "id": 514,
+          "nome": "Sandovalina",
+          "subtitulo": null
+        },
+        {
+          "id": 519,
+          "nome": "Santa Clara d'Oeste",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 378,
+      "nome": "Atletismo Feminino Cat. D",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 17,
+          "nome": "Álvares Machado",
+          "subtitulo": null
+        },
+        {
+          "id": 75,
+          "nome": "Birigui",
+          "subtitulo": null
+        },
+        {
+          "id": 87,
+          "nome": "Botucatu",
+          "subtitulo": null
+        },
+        {
+          "id": 88,
+          "nome": "Bragança Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 105,
+          "nome": "Cajamar",
+          "subtitulo": null
+        },
+        {
+          "id": 110,
+          "nome": "Campinas",
+          "subtitulo": null
+        },
+        {
+          "id": 297,
+          "nome": "Jundiaí",
+          "subtitulo": null
+        },
+        {
+          "id": 306,
+          "nome": "Lençóis Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 309,
+          "nome": "Lins",
+          "subtitulo": null
+        },
+        {
+          "id": 324,
+          "nome": "Mairiporã",
+          "subtitulo": null
+        },
+        {
+          "id": 354,
+          "nome": "Monte Alto",
+          "subtitulo": null
+        },
+        {
+          "id": 401,
+          "nome": "Palmital",
+          "subtitulo": null
+        },
+        {
+          "id": 448,
+          "nome": "Poá",
+          "subtitulo": null
+        },
+        {
+          "id": 467,
+          "nome": "Presidente Epitácio",
+          "subtitulo": null
+        },
+        {
+          "id": 491,
+          "nome": "Ribeirão Preto",
+          "subtitulo": null
+        },
+        {
+          "id": 500,
+          "nome": "Rosana",
+          "subtitulo": null
+        },
+        {
+          "id": 526,
+          "nome": "Santa Fé do Sul",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        },
+        {
+          "id": 593,
+          "nome": "Taboão da Serra",
+          "subtitulo": null
+        },
+        {
+          "id": 613,
+          "nome": "Tietê",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 386,
+      "nome": "Atletismo Feminino Cat. E",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 17,
+          "nome": "Álvares Machado",
+          "subtitulo": null
+        },
+        {
+          "id": 87,
+          "nome": "Botucatu",
+          "subtitulo": null
+        },
+        {
+          "id": 88,
+          "nome": "Bragança Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 110,
+          "nome": "Campinas",
+          "subtitulo": null
+        },
+        {
+          "id": 216,
+          "nome": "Guarulhos",
+          "subtitulo": null
+        },
+        {
+          "id": 269,
+          "nome": "Itararé",
+          "subtitulo": null
+        },
+        {
+          "id": 297,
+          "nome": "Jundiaí",
+          "subtitulo": null
+        },
+        {
+          "id": 309,
+          "nome": "Lins",
+          "subtitulo": null
+        },
+        {
+          "id": 312,
+          "nome": "Louveira",
+          "subtitulo": null
+        },
+        {
+          "id": 365,
+          "nome": "Narandiba",
+          "subtitulo": null
+        },
+        {
+          "id": 448,
+          "nome": "Poá",
+          "subtitulo": null
+        },
+        {
+          "id": 491,
+          "nome": "Ribeirão Preto",
+          "subtitulo": null
+        },
+        {
+          "id": 503,
+          "nome": "Rubinéia",
+          "subtitulo": null
+        },
+        {
+          "id": 526,
+          "nome": "Santa Fé do Sul",
+          "subtitulo": null
+        },
+        {
+          "id": 547,
+          "nome": "Santos",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 385,
+      "nome": "Atletismo Feminino Cat. F",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 17,
+          "nome": "Álvares Machado",
+          "subtitulo": null
+        },
+        {
+          "id": 110,
+          "nome": "Campinas",
+          "subtitulo": null
+        },
+        {
+          "id": 210,
+          "nome": "Guararapes",
+          "subtitulo": null
+        },
+        {
+          "id": 216,
+          "nome": "Guarulhos",
+          "subtitulo": null
+        },
+        {
+          "id": 287,
+          "nome": "Jandira",
+          "subtitulo": null
+        },
+        {
+          "id": 297,
+          "nome": "Jundiaí",
+          "subtitulo": null
+        },
+        {
+          "id": 309,
+          "nome": "Lins",
+          "subtitulo": null
+        },
+        {
+          "id": 330,
+          "nome": "Marília",
+          "subtitulo": null
+        },
+        {
+          "id": 354,
+          "nome": "Monte Alto",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 448,
+          "nome": "Poá",
+          "subtitulo": null
+        },
+        {
+          "id": 491,
+          "nome": "Ribeirão Preto",
+          "subtitulo": null
+        },
+        {
+          "id": 526,
+          "nome": "Santa Fé do Sul",
+          "subtitulo": null
+        },
+        {
+          "id": 568,
+          "nome": "São Pedro",
+          "subtitulo": null
+        },
+        {
+          "id": 600,
+          "nome": "Tapiraí",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 382,
+      "nome": "Atletismo Feminino Cat. G",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 2,
+          "nome": "Adamantina",
+          "subtitulo": null
+        },
+        {
+          "id": 48,
+          "nome": "Assis",
+          "subtitulo": null
+        },
+        {
+          "id": 49,
+          "nome": "Atibaia",
+          "subtitulo": null
+        },
+        {
+          "id": 75,
+          "nome": "Birigui",
+          "subtitulo": null
+        },
+        {
+          "id": 210,
+          "nome": "Guararapes",
+          "subtitulo": null
+        },
+        {
+          "id": 297,
+          "nome": "Jundiaí",
+          "subtitulo": null
+        },
+        {
+          "id": 298,
+          "nome": "Junqueirópolis",
+          "subtitulo": null
+        },
+        {
+          "id": 354,
+          "nome": "Monte Alto",
+          "subtitulo": null
+        },
+        {
+          "id": 414,
+          "nome": "Paulínia",
+          "subtitulo": null
+        },
+        {
+          "id": 491,
+          "nome": "Ribeirão Preto",
+          "subtitulo": null
+        },
+        {
+          "id": 622,
+          "nome": "Tupi Paulista",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 381,
+      "nome": "Atletismo Feminino Cat. H",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 17,
+          "nome": "Álvares Machado",
+          "subtitulo": null
+        },
+        {
+          "id": 622,
+          "nome": "Tupi Paulista",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 403,
+      "nome": "Atletismo Masculino Cat. A",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 64,
+          "nome": "Barretos",
+          "subtitulo": null
+        },
+        {
+          "id": 105,
+          "nome": "Cajamar",
+          "subtitulo": null
+        },
+        {
+          "id": 110,
+          "nome": "Campinas",
+          "subtitulo": null
+        },
+        {
+          "id": 123,
+          "nome": "Carapicuíba",
+          "subtitulo": null
+        },
+        {
+          "id": 297,
+          "nome": "Jundiaí",
+          "subtitulo": null
+        },
+        {
+          "id": 298,
+          "nome": "Junqueirópolis",
+          "subtitulo": null
+        },
+        {
+          "id": 306,
+          "nome": "Lençóis Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 330,
+          "nome": "Marília",
+          "subtitulo": null
+        },
+        {
+          "id": 403,
+          "nome": "Paraguaçu Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 424,
+          "nome": "Penápolis",
+          "subtitulo": null
+        },
+        {
+          "id": 431,
+          "nome": "Pindamonhangaba",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 491,
+          "nome": "Ribeirão Preto",
+          "subtitulo": null
+        },
+        {
+          "id": 526,
+          "nome": "Santa Fé do Sul",
+          "subtitulo": null
+        },
+        {
+          "id": 568,
+          "nome": "São Pedro",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        },
+        {
+          "id": 593,
+          "nome": "Taboão da Serra",
+          "subtitulo": null
+        },
+        {
+          "id": 600,
+          "nome": "Tapiraí",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 400,
+      "nome": "Atletismo Masculino Cat. B",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 33,
+          "nome": "Araçatuba",
+          "subtitulo": null
+        },
+        {
+          "id": 41,
+          "nome": "Arealva",
+          "subtitulo": null
+        },
+        {
+          "id": 64,
+          "nome": "Barretos",
+          "subtitulo": null
+        },
+        {
+          "id": 88,
+          "nome": "Bragança Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 105,
+          "nome": "Cajamar",
+          "subtitulo": null
+        },
+        {
+          "id": 110,
+          "nome": "Campinas",
+          "subtitulo": null
+        },
+        {
+          "id": 122,
+          "nome": "Caraguatatuba",
+          "subtitulo": null
+        },
+        {
+          "id": 123,
+          "nome": "Carapicuíba",
+          "subtitulo": null
+        },
+        {
+          "id": 269,
+          "nome": "Itararé",
+          "subtitulo": null
+        },
+        {
+          "id": 278,
+          "nome": "Ituverava",
+          "subtitulo": null
+        },
+        {
+          "id": 287,
+          "nome": "Jandira",
+          "subtitulo": null
+        },
+        {
+          "id": 297,
+          "nome": "Jundiaí",
+          "subtitulo": null
+        },
+        {
+          "id": 330,
+          "nome": "Marília",
+          "subtitulo": null
+        },
+        {
+          "id": 332,
+          "nome": "Martinópolis",
+          "subtitulo": null
+        },
+        {
+          "id": 443,
+          "nome": "Pirassununga",
+          "subtitulo": null
+        },
+        {
+          "id": 481,
+          "nome": "Registro",
+          "subtitulo": null
+        },
+        {
+          "id": 491,
+          "nome": "Ribeirão Preto",
+          "subtitulo": null
+        },
+        {
+          "id": 500,
+          "nome": "Rosana",
+          "subtitulo": null
+        },
+        {
+          "id": 503,
+          "nome": "Rubinéia",
+          "subtitulo": null
+        },
+        {
+          "id": 514,
+          "nome": "Sandovalina",
+          "subtitulo": null
+        },
+        {
+          "id": 526,
+          "nome": "Santa Fé do Sul",
+          "subtitulo": null
+        },
+        {
+          "id": 537,
+          "nome": "Santana de Parnaíba",
+          "subtitulo": null
+        },
+        {
+          "id": 562,
+          "nome": "São José dos Campos",
+          "subtitulo": null
+        },
+        {
+          "id": 567,
+          "nome": "São Paulo",
+          "subtitulo": null
+        },
+        {
+          "id": 581,
+          "nome": "Sertãozinho",
+          "subtitulo": null
+        },
+        {
+          "id": 230,
+          "nome": "Icém",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 383,
+      "nome": "Atletismo Masculino Cat. C",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 8,
+          "nome": "Águas de São Pedro",
+          "subtitulo": null
+        },
+        {
+          "id": 25,
+          "nome": "Andradina",
+          "subtitulo": null
+        },
+        {
+          "id": 64,
+          "nome": "Barretos",
+          "subtitulo": null
+        },
+        {
+          "id": 87,
+          "nome": "Botucatu",
+          "subtitulo": null
+        },
+        {
+          "id": 88,
+          "nome": "Bragança Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 105,
+          "nome": "Cajamar",
+          "subtitulo": null
+        },
+        {
+          "id": 110,
+          "nome": "Campinas",
+          "subtitulo": null
+        },
+        {
+          "id": 116,
+          "nome": "Cândido Mota",
+          "subtitulo": null
+        },
+        {
+          "id": 119,
+          "nome": "Capão Bonito",
+          "subtitulo": null
+        },
+        {
+          "id": 330,
+          "nome": "Marília",
+          "subtitulo": null
+        },
+        {
+          "id": 403,
+          "nome": "Paraguaçu Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 414,
+          "nome": "Paulínia",
+          "subtitulo": null
+        },
+        {
+          "id": 431,
+          "nome": "Pindamonhangaba",
+          "subtitulo": null
+        },
+        {
+          "id": 480,
+          "nome": "Reginópolis",
+          "subtitulo": null
+        },
+        {
+          "id": 491,
+          "nome": "Ribeirão Preto",
+          "subtitulo": null
+        },
+        {
+          "id": 524,
+          "nome": "Santa Cruz do Rio Pardo",
+          "subtitulo": null
+        },
+        {
+          "id": 526,
+          "nome": "Santa Fé do Sul",
+          "subtitulo": null
+        },
+        {
+          "id": 562,
+          "nome": "São José dos Campos",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        },
+        {
+          "id": 600,
+          "nome": "Tapiraí",
+          "subtitulo": null
+        },
+        {
+          "id": 519,
+          "nome": "Santa Clara d'Oeste",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 384,
+      "nome": "Atletismo Masculino Cat. D",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 17,
+          "nome": "Álvares Machado",
+          "subtitulo": null
+        },
+        {
+          "id": 25,
+          "nome": "Andradina",
+          "subtitulo": null
+        },
+        {
+          "id": 48,
+          "nome": "Assis",
+          "subtitulo": null
+        },
+        {
+          "id": 75,
+          "nome": "Birigui",
+          "subtitulo": null
+        },
+        {
+          "id": 123,
+          "nome": "Carapicuíba",
+          "subtitulo": null
+        },
+        {
+          "id": 269,
+          "nome": "Itararé",
+          "subtitulo": null
+        },
+        {
+          "id": 278,
+          "nome": "Ituverava",
+          "subtitulo": null
+        },
+        {
+          "id": 312,
+          "nome": "Louveira",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 448,
+          "nome": "Poá",
+          "subtitulo": null
+        },
+        {
+          "id": 467,
+          "nome": "Presidente Epitácio",
+          "subtitulo": null
+        },
+        {
+          "id": 503,
+          "nome": "Rubinéia",
+          "subtitulo": null
+        },
+        {
+          "id": 526,
+          "nome": "Santa Fé do Sul",
+          "subtitulo": null
+        },
+        {
+          "id": 562,
+          "nome": "São José dos Campos",
+          "subtitulo": null
+        },
+        {
+          "id": 593,
+          "nome": "Taboão da Serra",
+          "subtitulo": null
+        },
+        {
+          "id": 600,
+          "nome": "Tapiraí",
+          "subtitulo": null
+        },
+        {
+          "id": 315,
+          "nome": "Luís Antônio",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 398,
+      "nome": "Atletismo Masculino Cat. E",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 33,
+          "nome": "Araçatuba",
+          "subtitulo": null
+        },
+        {
+          "id": 7,
+          "nome": "Águas de Santa Bárbara",
+          "subtitulo": null
+        },
+        {
+          "id": 17,
+          "nome": "Álvares Machado",
+          "subtitulo": null
+        },
+        {
+          "id": 92,
+          "nome": "Brotas",
+          "subtitulo": null
+        },
+        {
+          "id": 216,
+          "nome": "Guarulhos",
+          "subtitulo": null
+        },
+        {
+          "id": 307,
+          "nome": "Limeira",
+          "subtitulo": null
+        },
+        {
+          "id": 330,
+          "nome": "Marília",
+          "subtitulo": null
+        },
+        {
+          "id": 344,
+          "nome": "Mirassol",
+          "subtitulo": null
+        },
+        {
+          "id": 354,
+          "nome": "Monte Alto",
+          "subtitulo": null
+        },
+        {
+          "id": 463,
+          "nome": "Praia Grande",
+          "subtitulo": null
+        },
+        {
+          "id": 481,
+          "nome": "Registro",
+          "subtitulo": null
+        },
+        {
+          "id": 491,
+          "nome": "Ribeirão Preto",
+          "subtitulo": null
+        },
+        {
+          "id": 500,
+          "nome": "Rosana",
+          "subtitulo": null
+        },
+        {
+          "id": 536,
+          "nome": "Santana da Ponte Pensa",
+          "subtitulo": null
+        },
+        {
+          "id": 562,
+          "nome": "São José dos Campos",
+          "subtitulo": null
+        },
+        {
+          "id": 567,
+          "nome": "São Paulo",
+          "subtitulo": null
+        },
+        {
+          "id": 568,
+          "nome": "São Pedro",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 395,
+      "nome": "Atletismo Masculino Cat. F",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 110,
+          "nome": "Campinas",
+          "subtitulo": null
+        },
+        {
+          "id": 17,
+          "nome": "Álvares Machado",
+          "subtitulo": null
+        },
+        {
+          "id": 105,
+          "nome": "Cajamar",
+          "subtitulo": null
+        },
+        {
+          "id": 259,
+          "nome": "Itapetininga",
+          "subtitulo": null
+        },
+        {
+          "id": 491,
+          "nome": "Ribeirão Preto",
+          "subtitulo": null
+        },
+        {
+          "id": 503,
+          "nome": "Rubinéia",
+          "subtitulo": null
+        },
+        {
+          "id": 607,
+          "nome": "Tarumã",
+          "subtitulo": null
+        },
+        {
+          "id": 76,
+          "nome": "Biritiba Mirim",
+          "subtitulo": null
+        },
+        {
+          "id": 519,
+          "nome": "Santa Clara d'Oeste",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 388,
+      "nome": "Atletismo Masculino Cat. G",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 33,
+          "nome": "Araçatuba",
+          "subtitulo": null
+        },
+        {
+          "id": 216,
+          "nome": "Guarulhos",
+          "subtitulo": null
+        },
+        {
+          "id": 256,
+          "nome": "Itanhaém",
+          "subtitulo": null
+        },
+        {
+          "id": 277,
+          "nome": "Itupeva",
+          "subtitulo": null
+        },
+        {
+          "id": 330,
+          "nome": "Marília",
+          "subtitulo": null
+        },
+        {
+          "id": 354,
+          "nome": "Monte Alto",
+          "subtitulo": null
+        },
+        {
+          "id": 401,
+          "nome": "Palmital",
+          "subtitulo": null
+        },
+        {
+          "id": 491,
+          "nome": "Ribeirão Preto",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 389,
+      "nome": "Atletismo Masculino Cat. H",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 75,
+          "nome": "Birigui",
+          "subtitulo": null
+        },
+        {
+          "id": 297,
+          "nome": "Jundiaí",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 406,
+      "nome": "Basquete 3x3 Feminino Cat. A",
+      "grupo": null,
+      "tipo": "grupos",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 49,
+          "nome": "Atibaia",
+          "subtitulo": null
+        },
+        {
+          "id": 53,
+          "nome": "Avaré",
+          "subtitulo": null
+        },
+        {
+          "id": 189,
+          "nome": "Franca",
+          "subtitulo": null
+        },
+        {
+          "id": 330,
+          "nome": "Marília",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 562,
+          "nome": "São José dos Campos",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        },
+        {
+          "id": 599,
+          "nome": "Tanabi",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 49,
+          "posicao": 1
+        },
+        {
+          "participanteId": 457,
+          "posicao": 2
+        },
+        {
+          "participanteId": 586,
+          "posicao": 3
+        },
+        {
+          "participanteId": 549,
+          "posicao": 4
+        },
+        {
+          "participanteId": 437,
+          "posicao": 5
+        },
+        {
+          "participanteId": 189,
+          "posicao": 6
+        },
+        {
+          "participanteId": 271,
+          "posicao": 7
+        },
+        {
+          "participanteId": 412,
+          "posicao": 8
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 5,
+          "min": 3,
+          "mensagem": "Turno único",
+          "pular_sorteio": true
+        },
+        {
+          "max": 2,
+          "min": 2,
+          "mensagem": "Melhor de 3 partidas",
+          "pular_sorteio": true
+        },
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 418,
+      "nome": "Basquete 3x3 Feminino Cat. B",
+      "grupo": null,
+      "tipo": "grupos",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 17,
+          "nome": "Álvares Machado",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 491,
+          "nome": "Ribeirão Preto",
+          "subtitulo": null
+        },
+        {
+          "id": 562,
+          "nome": "São José dos Campos",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 586,
+          "posicao": 1
+        },
+        {
+          "participanteId": 549,
+          "posicao": 2
+        },
+        {
+          "participanteId": 562,
+          "posicao": 3
+        },
+        {
+          "participanteId": 539,
+          "posicao": 4
+        },
+        {
+          "participanteId": 491,
+          "posicao": 5
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 5,
+          "min": 3,
+          "mensagem": "Turno único",
+          "pular_sorteio": true
+        },
+        {
+          "max": 2,
+          "min": 2,
+          "mensagem": "Melhor de 3 partidas",
+          "pular_sorteio": true
+        },
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 407,
+      "nome": "Basquete 3x3 Masculino Cat. A",
+      "grupo": null,
+      "tipo": "grupos",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 17,
+          "nome": "Álvares Machado",
+          "subtitulo": null
+        },
+        {
+          "id": 49,
+          "nome": "Atibaia",
+          "subtitulo": null
+        },
+        {
+          "id": 64,
+          "nome": "Barretos",
+          "subtitulo": null
+        },
+        {
+          "id": 148,
+          "nome": "Cravinhos",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 448,
+          "nome": "Poá",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 586,
+          "posicao": 1
+        },
+        {
+          "participanteId": 431,
+          "posicao": 2
+        },
+        {
+          "participanteId": 132,
+          "posicao": 3
+        },
+        {
+          "participanteId": 448,
+          "posicao": 4
+        },
+        {
+          "participanteId": 271,
+          "posicao": 5
+        },
+        {
+          "participanteId": 148,
+          "posicao": 6
+        },
+        {
+          "participanteId": 189,
+          "posicao": 7
+        },
+        {
+          "participanteId": 637,
+          "posicao": 8
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 5,
+          "min": 3,
+          "mensagem": "Turno único",
+          "pular_sorteio": true
+        },
+        {
+          "max": 2,
+          "min": 2,
+          "mensagem": "Melhor de 3 partidas",
+          "pular_sorteio": true
+        },
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 419,
+      "nome": "Basquete 3x3 Masculino Cat. B",
+      "grupo": null,
+      "tipo": "grupos",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 148,
+          "nome": "Cravinhos",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 491,
+          "nome": "Ribeirão Preto",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 132,
+          "posicao": 1
+        },
+        {
+          "participanteId": 148,
+          "posicao": 2
+        },
+        {
+          "participanteId": 276,
+          "posicao": 3
+        },
+        {
+          "participanteId": 491,
+          "posicao": 4
+        },
+        {
+          "participanteId": 463,
+          "posicao": 5
+        },
+        {
+          "participanteId": 549,
+          "posicao": 6
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 5,
+          "min": 3,
+          "mensagem": "Turno único",
+          "pular_sorteio": true
+        },
+        {
+          "max": 2,
+          "min": 2,
+          "mensagem": "Melhor de 3 partidas",
+          "pular_sorteio": true
+        },
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 425,
+      "nome": "Bocha Rafa Masculino ou Misto",
+      "grupo": null,
+      "tipo": "grupos",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 48,
+          "nome": "Assis",
+          "subtitulo": null
+        },
+        {
+          "id": 75,
+          "nome": "Birigui",
+          "subtitulo": null
+        },
+        {
+          "id": 91,
+          "nome": "Brodowski",
+          "subtitulo": null
+        },
+        {
+          "id": 103,
+          "nome": "Caieiras",
+          "subtitulo": null
+        },
+        {
+          "id": 189,
+          "nome": "Franca",
+          "subtitulo": null
+        },
+        {
+          "id": 212,
+          "nome": "Guaratinguetá",
+          "subtitulo": null
+        },
+        {
+          "id": 510,
+          "nome": "Saltinho",
+          "subtitulo": null
+        },
+        {
+          "id": 547,
+          "nome": "Santos",
+          "subtitulo": null
+        },
+        {
+          "id": 551,
+          "nome": "São Carlos",
+          "subtitulo": null
+        },
+        {
+          "id": 553,
+          "nome": "São João da Boa Vista",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        },
+        {
+          "id": 598,
+          "nome": "Tambaú",
+          "subtitulo": null
+        },
+        {
+          "id": 621,
+          "nome": "Tupã",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 586,
+          "posicao": 1
+        },
+        {
+          "participanteId": 550,
+          "posicao": 2
+        },
+        {
+          "participanteId": 41,
+          "posicao": 3
+        },
+        {
+          "participanteId": 330,
+          "posicao": 4
+        },
+        {
+          "participanteId": 91,
+          "posicao": 5
+        },
+        {
+          "participanteId": 549,
+          "posicao": 6
+        },
+        {
+          "participanteId": 191,
+          "posicao": 7
+        },
+        {
+          "participanteId": 458,
+          "posicao": 8
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 5,
+          "min": 3,
+          "mensagem": "Turno único",
+          "pular_sorteio": true
+        },
+        {
+          "max": 2,
+          "min": 2,
+          "mensagem": "Melhor de 3 partidas",
+          "pular_sorteio": true
+        },
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 426,
+      "nome": "Buraco Feminino",
+      "grupo": null,
+      "tipo": "grupos",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 67,
+          "nome": "Bastos",
+          "subtitulo": null
+        },
+        {
+          "id": 88,
+          "nome": "Bragança Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 116,
+          "nome": "Cândido Mota",
+          "subtitulo": null
+        },
+        {
+          "id": 122,
+          "nome": "Caraguatatuba",
+          "subtitulo": null
+        },
+        {
+          "id": 331,
+          "nome": "Marinópolis",
+          "subtitulo": null
+        },
+        {
+          "id": 414,
+          "nome": "Paulínia",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 526,
+          "nome": "Santa Fé do Sul",
+          "subtitulo": null
+        },
+        {
+          "id": 547,
+          "nome": "Santos",
+          "subtitulo": null
+        },
+        {
+          "id": 562,
+          "nome": "São José dos Campos",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        },
+        {
+          "id": 540,
+          "nome": "Santo Antônio da Alegria",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 539,
+          "posicao": 1
+        },
+        {
+          "participanteId": 147,
+          "posicao": 2
+        },
+        {
+          "participanteId": 41,
+          "posicao": 3
+        },
+        {
+          "participanteId": 48,
+          "posicao": 4
+        },
+        {
+          "participanteId": 393,
+          "posicao": 5
+        },
+        {
+          "participanteId": 586,
+          "posicao": 6
+        },
+        {
+          "participanteId": 540,
+          "posicao": 7
+        },
+        {
+          "participanteId": 294,
+          "posicao": 8
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 5,
+          "min": 3,
+          "mensagem": "Turno único",
+          "pular_sorteio": true
+        },
+        {
+          "max": 2,
+          "min": 2,
+          "mensagem": "Melhor de 3 partidas",
+          "pular_sorteio": true
+        },
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 413,
+      "nome": "Buraco Masculino",
+      "grupo": null,
+      "tipo": "grupos",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 29,
+          "nome": "Aparecida",
+          "subtitulo": null
+        },
+        {
+          "id": 127,
+          "nome": "Castilho",
+          "subtitulo": null
+        },
+        {
+          "id": 278,
+          "nome": "Ituverava",
+          "subtitulo": null
+        },
+        {
+          "id": 414,
+          "nome": "Paulínia",
+          "subtitulo": null
+        },
+        {
+          "id": 510,
+          "nome": "Saltinho",
+          "subtitulo": null
+        },
+        {
+          "id": 514,
+          "nome": "Sandovalina",
+          "subtitulo": null
+        },
+        {
+          "id": 567,
+          "nome": "São Paulo",
+          "subtitulo": null
+        },
+        {
+          "id": 600,
+          "nome": "Tapiraí",
+          "subtitulo": null
+        },
+        {
+          "id": 641,
+          "nome": "Viradouro",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 45,
+          "posicao": 1
+        },
+        {
+          "participanteId": 458,
+          "posicao": 2
+        },
+        {
+          "participanteId": 103,
+          "posicao": 3
+        },
+        {
+          "participanteId": 110,
+          "posicao": 4
+        },
+        {
+          "participanteId": 334,
+          "posicao": 5
+        },
+        {
+          "participanteId": 567,
+          "posicao": 6
+        },
+        {
+          "participanteId": 324,
+          "posicao": 7
+        },
+        {
+          "participanteId": 132,
+          "posicao": 8
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 5,
+          "min": 3,
+          "mensagem": "Turno único",
+          "pular_sorteio": true
+        },
+        {
+          "max": 2,
+          "min": 2,
+          "mensagem": "Melhor de 3 partidas",
+          "pular_sorteio": true
+        },
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 362,
+      "nome": "Coreografia Cat. A",
+      "grupo": null,
+      "tipo": "ordem_entrada",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 38,
+          "nome": "Araraquara",
+          "subtitulo": null
+        },
+        {
+          "id": 112,
+          "nome": "Campos do Jordão",
+          "subtitulo": null
+        },
+        {
+          "id": 127,
+          "nome": "Castilho",
+          "subtitulo": null
+        },
+        {
+          "id": 285,
+          "nome": "Jales",
+          "subtitulo": null
+        },
+        {
+          "id": 354,
+          "nome": "Monte Alto",
+          "subtitulo": null
+        },
+        {
+          "id": 463,
+          "nome": "Praia Grande",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        },
+        {
+          "id": 607,
+          "nome": "Tarumã",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 375,
+      "nome": "Coreografia Cat. B",
+      "grupo": null,
+      "tipo": "ordem_entrada",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 2,
+          "nome": "Adamantina",
+          "subtitulo": null
+        },
+        {
+          "id": 48,
+          "nome": "Assis",
+          "subtitulo": null
+        },
+        {
+          "id": 66,
+          "nome": "Barueri",
+          "subtitulo": null
+        },
+        {
+          "id": 87,
+          "nome": "Botucatu",
+          "subtitulo": null
+        },
+        {
+          "id": 110,
+          "nome": "Campinas",
+          "subtitulo": null
+        },
+        {
+          "id": 111,
+          "nome": "Campo Limpo Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 189,
+          "nome": "Franca",
+          "subtitulo": null
+        },
+        {
+          "id": 216,
+          "nome": "Guarulhos",
+          "subtitulo": null
+        },
+        {
+          "id": 390,
+          "nome": "Orlândia",
+          "subtitulo": null
+        },
+        {
+          "id": 562,
+          "nome": "São José dos Campos",
+          "subtitulo": null
+        },
+        {
+          "id": 620,
+          "nome": "Tuiuti",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 376,
+      "nome": "Damas Feminino",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 49,
+          "nome": "Atibaia",
+          "subtitulo": null
+        },
+        {
+          "id": 75,
+          "nome": "Birigui",
+          "subtitulo": null
+        },
+        {
+          "id": 189,
+          "nome": "Franca",
+          "subtitulo": null
+        },
+        {
+          "id": 216,
+          "nome": "Guarulhos",
+          "subtitulo": null
+        },
+        {
+          "id": 297,
+          "nome": "Jundiaí",
+          "subtitulo": null
+        },
+        {
+          "id": 306,
+          "nome": "Lençóis Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 463,
+          "nome": "Praia Grande",
+          "subtitulo": null
+        },
+        {
+          "id": 526,
+          "nome": "Santa Fé do Sul",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        },
+        {
+          "id": 620,
+          "nome": "Tuiuti",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 364,
+      "nome": "Damas Masculino",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 48,
+          "nome": "Assis",
+          "subtitulo": null
+        },
+        {
+          "id": 69,
+          "nome": "Bauru",
+          "subtitulo": null
+        },
+        {
+          "id": 110,
+          "nome": "Campinas",
+          "subtitulo": null
+        },
+        {
+          "id": 189,
+          "nome": "Franca",
+          "subtitulo": null
+        },
+        {
+          "id": 256,
+          "nome": "Itanhaém",
+          "subtitulo": null
+        },
+        {
+          "id": 425,
+          "nome": "Pereira Barreto",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 463,
+          "nome": "Praia Grande",
+          "subtitulo": null
+        },
+        {
+          "id": 553,
+          "nome": "São João da Boa Vista",
+          "subtitulo": null
+        },
+        {
+          "id": 561,
+          "nome": "São José do Rio Preto",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        },
+        {
+          "id": 612,
+          "nome": "Terra Roxa",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 357,
+      "nome": "Dança de Salão Misto Cat. A",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 38,
+          "nome": "Araraquara",
+          "subtitulo": null
+        },
+        {
+          "id": 75,
+          "nome": "Birigui",
+          "subtitulo": null
+        },
+        {
+          "id": 105,
+          "nome": "Cajamar",
+          "subtitulo": null
+        },
+        {
+          "id": 116,
+          "nome": "Cândido Mota",
+          "subtitulo": null
+        },
+        {
+          "id": 189,
+          "nome": "Franca",
+          "subtitulo": null
+        },
+        {
+          "id": 403,
+          "nome": "Paraguaçu Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 463,
+          "nome": "Praia Grande",
+          "subtitulo": null
+        },
+        {
+          "id": 550,
+          "nome": "São Caetano do Sul",
+          "subtitulo": null
+        },
+        {
+          "id": 562,
+          "nome": "São José dos Campos",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 374,
+      "nome": "Dança de Salão Misto Cat. B",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 49,
+          "nome": "Atibaia",
+          "subtitulo": null
+        },
+        {
+          "id": 75,
+          "nome": "Birigui",
+          "subtitulo": null
+        },
+        {
+          "id": 103,
+          "nome": "Caieiras",
+          "subtitulo": null
+        },
+        {
+          "id": 122,
+          "nome": "Caraguatatuba",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 463,
+          "nome": "Praia Grande",
+          "subtitulo": null
+        },
+        {
+          "id": 500,
+          "nome": "Rosana",
+          "subtitulo": null
+        },
+        {
+          "id": 567,
+          "nome": "São Paulo",
+          "subtitulo": null
+        },
+        {
+          "id": 581,
+          "nome": "Sertãozinho",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        },
+        {
+          "id": 607,
+          "nome": "Tarumã",
+          "subtitulo": null
+        },
+        {
+          "id": 621,
+          "nome": "Tupã",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 358,
+      "nome": "Dança de Salão Misto Cat. C",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 216,
+          "nome": "Guarulhos",
+          "subtitulo": null
+        },
+        {
+          "id": 243,
+          "nome": "Ipaussu",
+          "subtitulo": null
+        },
+        {
+          "id": 431,
+          "nome": "Pindamonhangaba",
+          "subtitulo": null
+        },
+        {
+          "id": 468,
+          "nome": "Presidente Prudente",
+          "subtitulo": null
+        },
+        {
+          "id": 526,
+          "nome": "Santa Fé do Sul",
+          "subtitulo": null
+        },
+        {
+          "id": 539,
+          "nome": "Santo André",
+          "subtitulo": null
+        },
+        {
+          "id": 567,
+          "nome": "São Paulo",
+          "subtitulo": null
+        },
+        {
+          "id": 581,
+          "nome": "Sertãozinho",
+          "subtitulo": null
+        },
+        {
+          "id": 621,
+          "nome": "Tupã",
+          "subtitulo": null
+        },
+        {
+          "id": 633,
+          "nome": "Valinhos",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 427,
+      "nome": "Dominó Feminino",
+      "grupo": null,
+      "tipo": "grupos",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 87,
+          "nome": "Botucatu",
+          "subtitulo": null
+        },
+        {
+          "id": 184,
+          "nome": "Ferraz de Vasconcelos",
+          "subtitulo": null
+        },
+        {
+          "id": 243,
+          "nome": "Ipaussu",
+          "subtitulo": null
+        },
+        {
+          "id": 287,
+          "nome": "Jandira",
+          "subtitulo": null
+        },
+        {
+          "id": 307,
+          "nome": "Limeira",
+          "subtitulo": null
+        },
+        {
+          "id": 324,
+          "nome": "Mairiporã",
+          "subtitulo": null
+        },
+        {
+          "id": 514,
+          "nome": "Sandovalina",
+          "subtitulo": null
+        },
+        {
+          "id": 532,
+          "nome": "Santa Rita do Passa Quatro",
+          "subtitulo": null
+        },
+        {
+          "id": 537,
+          "nome": "Santana de Parnaíba",
+          "subtitulo": null
+        },
+        {
+          "id": 621,
+          "nome": "Tupã",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 553,
+          "posicao": 1
+        },
+        {
+          "participanteId": 148,
+          "posicao": 2
+        },
+        {
+          "participanteId": 238,
+          "posicao": 3
+        },
+        {
+          "participanteId": 324,
+          "posicao": 4
+        },
+        {
+          "participanteId": 277,
+          "posicao": 5
+        },
+        {
+          "participanteId": 468,
+          "posicao": 6
+        },
+        {
+          "participanteId": 537,
+          "posicao": 7
+        },
+        {
+          "participanteId": 523,
+          "posicao": 8
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 5,
+          "min": 3,
+          "mensagem": "Turno único",
+          "pular_sorteio": true
+        },
+        {
+          "max": 2,
+          "min": 2,
+          "mensagem": "Melhor de 3 partidas",
+          "pular_sorteio": true
+        },
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 414,
+      "nome": "Dominó Masculino",
+      "grupo": null,
+      "tipo": "grupos",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 5,
+          "nome": "Águas da Prata",
+          "subtitulo": null
+        },
+        {
+          "id": 79,
+          "nome": "Bofete",
+          "subtitulo": null
+        },
+        {
+          "id": 251,
+          "nome": "Irapuru",
+          "subtitulo": null
+        },
+        {
+          "id": 287,
+          "nome": "Jandira",
+          "subtitulo": null
+        },
+        {
+          "id": 344,
+          "nome": "Mirassol",
+          "subtitulo": null
+        },
+        {
+          "id": 373,
+          "nome": "Nova Canaã Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 514,
+          "nome": "Sandovalina",
+          "subtitulo": null
+        },
+        {
+          "id": 523,
+          "nome": "Santa Cruz das Palmeiras",
+          "subtitulo": null
+        },
+        {
+          "id": 568,
+          "nome": "São Pedro",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        },
+        {
+          "id": 621,
+          "nome": "Tupã",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 641,
+          "posicao": 1
+        },
+        {
+          "participanteId": 463,
+          "posicao": 2
+        },
+        {
+          "participanteId": 344,
+          "posicao": 3
+        },
+        {
+          "participanteId": 88,
+          "posicao": 4
+        },
+        {
+          "participanteId": 111,
+          "posicao": 5
+        },
+        {
+          "participanteId": 514,
+          "posicao": 6
+        },
+        {
+          "participanteId": 216,
+          "posicao": 7
+        },
+        {
+          "participanteId": 45,
+          "posicao": 8
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 5,
+          "min": 3,
+          "mensagem": "Turno único",
+          "pular_sorteio": true
+        },
+        {
+          "max": 2,
+          "min": 2,
+          "mensagem": "Melhor de 3 partidas",
+          "pular_sorteio": true
+        },
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 415,
+      "nome": "Malha Masculino ou Misto",
+      "grupo": null,
+      "tipo": "grupos",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 48,
+          "nome": "Assis",
+          "subtitulo": null
+        },
+        {
+          "id": 88,
+          "nome": "Bragança Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 189,
+          "nome": "Franca",
+          "subtitulo": null
+        },
+        {
+          "id": 232,
+          "nome": "Igaraçu do Tietê",
+          "subtitulo": null
+        },
+        {
+          "id": 297,
+          "nome": "Jundiaí",
+          "subtitulo": null
+        },
+        {
+          "id": 342,
+          "nome": "Mirandópolis",
+          "subtitulo": null
+        },
+        {
+          "id": 424,
+          "nome": "Penápolis",
+          "subtitulo": null
+        },
+        {
+          "id": 463,
+          "nome": "Praia Grande",
+          "subtitulo": null
+        },
+        {
+          "id": 513,
+          "nome": "Salto Grande",
+          "subtitulo": null
+        },
+        {
+          "id": 562,
+          "nome": "São José dos Campos",
+          "subtitulo": null
+        },
+        {
+          "id": 565,
+          "nome": "São Manuel",
+          "subtitulo": null
+        },
+        {
+          "id": 567,
+          "nome": "São Paulo",
+          "subtitulo": null
+        },
+        {
+          "id": 621,
+          "nome": "Tupã",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 562,
+          "posicao": 1
+        },
+        {
+          "participanteId": 33,
+          "posicao": 2
+        },
+        {
+          "participanteId": 437,
+          "posicao": 3
+        },
+        {
+          "participanteId": 280,
+          "posicao": 4
+        },
+        {
+          "participanteId": 4,
+          "posicao": 5
+        },
+        {
+          "participanteId": 443,
+          "posicao": 6
+        },
+        {
+          "participanteId": 487,
+          "posicao": 7
+        },
+        {
+          "participanteId": 553,
+          "posicao": 8
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 5,
+          "min": 3,
+          "mensagem": "Turno único",
+          "pular_sorteio": true
+        },
+        {
+          "max": 2,
+          "min": 2,
+          "mensagem": "Melhor de 3 partidas",
+          "pular_sorteio": true
+        },
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 396,
+      "nome": "Natação Feminino Cat. A",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 2,
+          "nome": "Adamantina",
+          "subtitulo": null
+        },
+        {
+          "id": 64,
+          "nome": "Barretos",
+          "subtitulo": null
+        },
+        {
+          "id": 87,
+          "nome": "Botucatu",
+          "subtitulo": null
+        },
+        {
+          "id": 210,
+          "nome": "Guararapes",
+          "subtitulo": null
+        },
+        {
+          "id": 468,
+          "nome": "Presidente Prudente",
+          "subtitulo": null
+        },
+        {
+          "id": 481,
+          "nome": "Registro",
+          "subtitulo": null
+        },
+        {
+          "id": 503,
+          "nome": "Rubinéia",
+          "subtitulo": null
+        },
+        {
+          "id": 536,
+          "nome": "Santana da Ponte Pensa",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 397,
+      "nome": "Natação Feminino Cat. B",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 33,
+          "nome": "Araçatuba",
+          "subtitulo": null
+        },
+        {
+          "id": 75,
+          "nome": "Birigui",
+          "subtitulo": null
+        },
+        {
+          "id": 87,
+          "nome": "Botucatu",
+          "subtitulo": null
+        },
+        {
+          "id": 189,
+          "nome": "Franca",
+          "subtitulo": null
+        },
+        {
+          "id": 448,
+          "nome": "Poá",
+          "subtitulo": null
+        },
+        {
+          "id": 468,
+          "nome": "Presidente Prudente",
+          "subtitulo": null
+        },
+        {
+          "id": 562,
+          "nome": "São José dos Campos",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 401,
+      "nome": "Natação Feminino Cat. C",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 49,
+          "nome": "Atibaia",
+          "subtitulo": null
+        },
+        {
+          "id": 69,
+          "nome": "Bauru",
+          "subtitulo": null
+        },
+        {
+          "id": 75,
+          "nome": "Birigui",
+          "subtitulo": null
+        },
+        {
+          "id": 189,
+          "nome": "Franca",
+          "subtitulo": null
+        },
+        {
+          "id": 237,
+          "nome": "Ilha Solteira",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 448,
+          "nome": "Poá",
+          "subtitulo": null
+        },
+        {
+          "id": 468,
+          "nome": "Presidente Prudente",
+          "subtitulo": null
+        },
+        {
+          "id": 562,
+          "nome": "São José dos Campos",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 379,
+      "nome": "Natação Feminino Cat. D",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 8,
+          "nome": "Águas de São Pedro",
+          "subtitulo": null
+        },
+        {
+          "id": 48,
+          "nome": "Assis",
+          "subtitulo": null
+        },
+        {
+          "id": 88,
+          "nome": "Bragança Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 182,
+          "nome": "Fernandópolis",
+          "subtitulo": null
+        },
+        {
+          "id": 216,
+          "nome": "Guarulhos",
+          "subtitulo": null
+        },
+        {
+          "id": 238,
+          "nome": "Ilhabela",
+          "subtitulo": null
+        },
+        {
+          "id": 463,
+          "nome": "Praia Grande",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        },
+        {
+          "id": 621,
+          "nome": "Tupã",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 399,
+      "nome": "Natação Feminino Cat. E",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 87,
+          "nome": "Botucatu",
+          "subtitulo": null
+        },
+        {
+          "id": 216,
+          "nome": "Guarulhos",
+          "subtitulo": null
+        },
+        {
+          "id": 280,
+          "nome": "Jaboticabal",
+          "subtitulo": null
+        },
+        {
+          "id": 297,
+          "nome": "Jundiaí",
+          "subtitulo": null
+        },
+        {
+          "id": 443,
+          "nome": "Pirassununga",
+          "subtitulo": null
+        },
+        {
+          "id": 567,
+          "nome": "São Paulo",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        },
+        {
+          "id": 620,
+          "nome": "Tuiuti",
+          "subtitulo": null
+        },
+        {
+          "id": 645,
+          "nome": "Votuporanga",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 393,
+      "nome": "Natação Feminino Cat. F",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 88,
+          "nome": "Bragança Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 122,
+          "nome": "Caraguatatuba",
+          "subtitulo": null
+        },
+        {
+          "id": 216,
+          "nome": "Guarulhos",
+          "subtitulo": null
+        },
+        {
+          "id": 309,
+          "nome": "Lins",
+          "subtitulo": null
+        },
+        {
+          "id": 468,
+          "nome": "Presidente Prudente",
+          "subtitulo": null
+        },
+        {
+          "id": 526,
+          "nome": "Santa Fé do Sul",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 402,
+      "nome": "Natação Feminino Cat. G",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 49,
+          "nome": "Atibaia",
+          "subtitulo": null
+        },
+        {
+          "id": 75,
+          "nome": "Birigui",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 380,
+      "nome": "Natação Feminino Cat. H",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 370,
+      "nome": "Natação Masculino Cat. A",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 33,
+          "nome": "Araçatuba",
+          "subtitulo": null
+        },
+        {
+          "id": 39,
+          "nome": "Araras",
+          "subtitulo": null
+        },
+        {
+          "id": 48,
+          "nome": "Assis",
+          "subtitulo": null
+        },
+        {
+          "id": 64,
+          "nome": "Barretos",
+          "subtitulo": null
+        },
+        {
+          "id": 87,
+          "nome": "Botucatu",
+          "subtitulo": null
+        },
+        {
+          "id": 97,
+          "nome": "Cabreúva",
+          "subtitulo": null
+        },
+        {
+          "id": 278,
+          "nome": "Ituverava",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 526,
+          "nome": "Santa Fé do Sul",
+          "subtitulo": null
+        },
+        {
+          "id": 562,
+          "nome": "São José dos Campos",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 394,
+      "nome": "Natação Masculino Cat. B",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 8,
+          "nome": "Águas de São Pedro",
+          "subtitulo": null
+        },
+        {
+          "id": 33,
+          "nome": "Araçatuba",
+          "subtitulo": null
+        },
+        {
+          "id": 75,
+          "nome": "Birigui",
+          "subtitulo": null
+        },
+        {
+          "id": 189,
+          "nome": "Franca",
+          "subtitulo": null
+        },
+        {
+          "id": 278,
+          "nome": "Ituverava",
+          "subtitulo": null
+        },
+        {
+          "id": 463,
+          "nome": "Praia Grande",
+          "subtitulo": null
+        },
+        {
+          "id": 468,
+          "nome": "Presidente Prudente",
+          "subtitulo": null
+        },
+        {
+          "id": 526,
+          "nome": "Santa Fé do Sul",
+          "subtitulo": null
+        },
+        {
+          "id": 562,
+          "nome": "São José dos Campos",
+          "subtitulo": null
+        },
+        {
+          "id": 570,
+          "nome": "São Roque",
+          "subtitulo": null
+        },
+        {
+          "id": 290,
+          "nome": "Jaú",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 369,
+      "nome": "Natação Masculino Cat. C",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 33,
+          "nome": "Araçatuba",
+          "subtitulo": null
+        },
+        {
+          "id": 48,
+          "nome": "Assis",
+          "subtitulo": null
+        },
+        {
+          "id": 189,
+          "nome": "Franca",
+          "subtitulo": null
+        },
+        {
+          "id": 330,
+          "nome": "Marília",
+          "subtitulo": null
+        },
+        {
+          "id": 532,
+          "nome": "Santa Rita do Passa Quatro",
+          "subtitulo": null
+        },
+        {
+          "id": 567,
+          "nome": "São Paulo",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 387,
+      "nome": "Natação Masculino Cat. D",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 33,
+          "nome": "Araçatuba",
+          "subtitulo": null
+        },
+        {
+          "id": 88,
+          "nome": "Bragança Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 98,
+          "nome": "Caçapava",
+          "subtitulo": null
+        },
+        {
+          "id": 278,
+          "nome": "Ituverava",
+          "subtitulo": null
+        },
+        {
+          "id": 280,
+          "nome": "Jaboticabal",
+          "subtitulo": null
+        },
+        {
+          "id": 468,
+          "nome": "Presidente Prudente",
+          "subtitulo": null
+        },
+        {
+          "id": 503,
+          "nome": "Rubinéia",
+          "subtitulo": null
+        },
+        {
+          "id": 537,
+          "nome": "Santana de Parnaíba",
+          "subtitulo": null
+        },
+        {
+          "id": 567,
+          "nome": "São Paulo",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        },
+        {
+          "id": 599,
+          "nome": "Tanabi",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 355,
+      "nome": "Natação Masculino Cat. E",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 33,
+          "nome": "Araçatuba",
+          "subtitulo": null
+        },
+        {
+          "id": 88,
+          "nome": "Bragança Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 210,
+          "nome": "Guararapes",
+          "subtitulo": null
+        },
+        {
+          "id": 215,
+          "nome": "Guarujá",
+          "subtitulo": null
+        },
+        {
+          "id": 278,
+          "nome": "Ituverava",
+          "subtitulo": null
+        },
+        {
+          "id": 297,
+          "nome": "Jundiaí",
+          "subtitulo": null
+        },
+        {
+          "id": 324,
+          "nome": "Mairiporã",
+          "subtitulo": null
+        },
+        {
+          "id": 330,
+          "nome": "Marília",
+          "subtitulo": null
+        },
+        {
+          "id": 562,
+          "nome": "São José dos Campos",
+          "subtitulo": null
+        },
+        {
+          "id": 567,
+          "nome": "São Paulo",
+          "subtitulo": null
+        },
+        {
+          "id": 568,
+          "nome": "São Pedro",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 371,
+      "nome": "Natação Masculino Cat. F",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 5,
+          "nome": "Águas da Prata",
+          "subtitulo": null
+        },
+        {
+          "id": 75,
+          "nome": "Birigui",
+          "subtitulo": null
+        },
+        {
+          "id": 98,
+          "nome": "Caçapava",
+          "subtitulo": null
+        },
+        {
+          "id": 297,
+          "nome": "Jundiaí",
+          "subtitulo": null
+        },
+        {
+          "id": 394,
+          "nome": "Ourinhos",
+          "subtitulo": null
+        },
+        {
+          "id": 412,
+          "nome": "Patrocínio Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 443,
+          "nome": "Pirassununga",
+          "subtitulo": null
+        },
+        {
+          "id": 468,
+          "nome": "Presidente Prudente",
+          "subtitulo": null
+        },
+        {
+          "id": 503,
+          "nome": "Rubinéia",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 356,
+      "nome": "Natação Masculino Cat. G",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 2,
+          "nome": "Adamantina",
+          "subtitulo": null
+        },
+        {
+          "id": 278,
+          "nome": "Ituverava",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 372,
+      "nome": "Natação Masculino Cat. H",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 411,
+      "nome": "Tênis de Mesa Feminino Cat. A",
+      "grupo": null,
+      "tipo": "grupos",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 38,
+          "nome": "Araraquara",
+          "subtitulo": null
+        },
+        {
+          "id": 48,
+          "nome": "Assis",
+          "subtitulo": null
+        },
+        {
+          "id": 69,
+          "nome": "Bauru",
+          "subtitulo": null
+        },
+        {
+          "id": 75,
+          "nome": "Birigui",
+          "subtitulo": null
+        },
+        {
+          "id": 259,
+          "nome": "Itapetininga",
+          "subtitulo": null
+        },
+        {
+          "id": 330,
+          "nome": "Marília",
+          "subtitulo": null
+        },
+        {
+          "id": 562,
+          "nome": "São José dos Campos",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        },
+        {
+          "id": 621,
+          "nome": "Tupã",
+          "subtitulo": null
+        },
+        {
+          "id": 633,
+          "nome": "Valinhos",
+          "subtitulo": null
+        },
+        {
+          "id": 290,
+          "nome": "Jaú",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 586,
+          "posicao": 1
+        },
+        {
+          "participanteId": 347,
+          "posicao": 2
+        },
+        {
+          "participanteId": 75,
+          "posicao": 3
+        },
+        {
+          "participanteId": 539,
+          "posicao": 4
+        },
+        {
+          "participanteId": 567,
+          "posicao": 5
+        },
+        {
+          "participanteId": 491,
+          "posicao": 6
+        },
+        {
+          "participanteId": 562,
+          "posicao": 7
+        },
+        {
+          "participanteId": 33,
+          "posicao": 8
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 5,
+          "min": 3,
+          "mensagem": "Turno único",
+          "pular_sorteio": true
+        },
+        {
+          "max": 2,
+          "min": 2,
+          "mensagem": "Melhor de 3 partidas",
+          "pular_sorteio": true
+        },
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 424,
+      "nome": "Tênis de Mesa Feminino Cat. B",
+      "grupo": null,
+      "tipo": "grupos",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 17,
+          "nome": "Álvares Machado",
+          "subtitulo": null
+        },
+        {
+          "id": 297,
+          "nome": "Jundiaí",
+          "subtitulo": null
+        },
+        {
+          "id": 394,
+          "nome": "Ourinhos",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 448,
+          "nome": "Poá",
+          "subtitulo": null
+        },
+        {
+          "id": 495,
+          "nome": "Rio Claro",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 448,
+          "posicao": 1
+        },
+        {
+          "participanteId": 348,
+          "posicao": 2
+        },
+        {
+          "participanteId": 347,
+          "posicao": 3
+        },
+        {
+          "participanteId": 495,
+          "posicao": 4
+        },
+        {
+          "participanteId": 189,
+          "posicao": 5
+        },
+        {
+          "participanteId": 481,
+          "posicao": 6
+        },
+        {
+          "participanteId": 549,
+          "posicao": 7
+        },
+        {
+          "participanteId": 430,
+          "posicao": 8
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 5,
+          "min": 3,
+          "mensagem": "Turno único",
+          "pular_sorteio": true
+        },
+        {
+          "max": 2,
+          "min": 2,
+          "mensagem": "Melhor de 3 partidas",
+          "pular_sorteio": true
+        },
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 412,
+      "nome": "Tênis de Mesa Feminino Cat. C",
+      "grupo": null,
+      "tipo": "grupos",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 70,
+          "nome": "Bebedouro",
+          "subtitulo": null
+        },
+        {
+          "id": 111,
+          "nome": "Campo Limpo Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 182,
+          "nome": "Fernandópolis",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 443,
+          "nome": "Pirassununga",
+          "subtitulo": null
+        },
+        {
+          "id": 491,
+          "nome": "Ribeirão Preto",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        },
+        {
+          "id": 621,
+          "nome": "Tupã",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 590,
+          "posicao": 1
+        },
+        {
+          "participanteId": 586,
+          "posicao": 2
+        },
+        {
+          "participanteId": 562,
+          "posicao": 3
+        },
+        {
+          "participanteId": 48,
+          "posicao": 4
+        },
+        {
+          "participanteId": 567,
+          "posicao": 5
+        },
+        {
+          "participanteId": 437,
+          "posicao": 6
+        },
+        {
+          "participanteId": 539,
+          "posicao": 7
+        },
+        {
+          "participanteId": 182,
+          "posicao": 8
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 5,
+          "min": 3,
+          "mensagem": "Turno único",
+          "pular_sorteio": true
+        },
+        {
+          "max": 2,
+          "min": 2,
+          "mensagem": "Melhor de 3 partidas",
+          "pular_sorteio": true
+        },
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 422,
+      "nome": "Tênis de Mesa Masculino Cat.A",
+      "grupo": null,
+      "tipo": "grupos",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 26,
+          "nome": "Angatuba",
+          "subtitulo": null
+        },
+        {
+          "id": 48,
+          "nome": "Assis",
+          "subtitulo": null
+        },
+        {
+          "id": 75,
+          "nome": "Birigui",
+          "subtitulo": null
+        },
+        {
+          "id": 103,
+          "nome": "Caieiras",
+          "subtitulo": null
+        },
+        {
+          "id": 125,
+          "nome": "Casa Branca",
+          "subtitulo": null
+        },
+        {
+          "id": 216,
+          "nome": "Guarulhos",
+          "subtitulo": null
+        },
+        {
+          "id": 269,
+          "nome": "Itararé",
+          "subtitulo": null
+        },
+        {
+          "id": 288,
+          "nome": "Jardinópolis",
+          "subtitulo": null
+        },
+        {
+          "id": 330,
+          "nome": "Marília",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 567,
+          "nome": "São Paulo",
+          "subtitulo": null
+        },
+        {
+          "id": 603,
+          "nome": "Taquaritinga",
+          "subtitulo": null
+        },
+        {
+          "id": 43,
+          "nome": "Areiópolis",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 549,
+          "posicao": 1
+        },
+        {
+          "participanteId": 562,
+          "posicao": 2
+        },
+        {
+          "participanteId": 348,
+          "posicao": 3
+        },
+        {
+          "participanteId": 88,
+          "posicao": 4
+        },
+        {
+          "participanteId": 103,
+          "posicao": 5
+        },
+        {
+          "participanteId": 511,
+          "posicao": 6
+        },
+        {
+          "participanteId": 75,
+          "posicao": 7
+        },
+        {
+          "participanteId": 273,
+          "posicao": 8
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 5,
+          "min": 3,
+          "mensagem": "Turno único",
+          "pular_sorteio": true
+        },
+        {
+          "max": 2,
+          "min": 2,
+          "mensagem": "Melhor de 3 partidas",
+          "pular_sorteio": true
+        },
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 410,
+      "nome": "Tênis de Mesa Masculino Cat. B",
+      "grupo": null,
+      "tipo": "grupos",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 8,
+          "nome": "Águas de São Pedro",
+          "subtitulo": null
+        },
+        {
+          "id": 67,
+          "nome": "Bastos",
+          "subtitulo": null
+        },
+        {
+          "id": 75,
+          "nome": "Birigui",
+          "subtitulo": null
+        },
+        {
+          "id": 88,
+          "nome": "Bragança Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 111,
+          "nome": "Campo Limpo Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 394,
+          "nome": "Ourinhos",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 448,
+          "nome": "Poá",
+          "subtitulo": null
+        },
+        {
+          "id": 495,
+          "nome": "Rio Claro",
+          "subtitulo": null
+        },
+        {
+          "id": 547,
+          "nome": "Santos",
+          "subtitulo": null
+        },
+        {
+          "id": 562,
+          "nome": "São José dos Campos",
+          "subtitulo": null
+        },
+        {
+          "id": 567,
+          "nome": "São Paulo",
+          "subtitulo": null
+        },
+        {
+          "id": 581,
+          "nome": "Sertãozinho",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 216,
+          "posicao": 1
+        },
+        {
+          "participanteId": 586,
+          "posicao": 2
+        },
+        {
+          "participanteId": 495,
+          "posicao": 3
+        },
+        {
+          "participanteId": 550,
+          "posicao": 4
+        },
+        {
+          "participanteId": 511,
+          "posicao": 5
+        },
+        {
+          "participanteId": 448,
+          "posicao": 6
+        },
+        {
+          "participanteId": 549,
+          "posicao": 7
+        },
+        {
+          "participanteId": 271,
+          "posicao": 8
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 5,
+          "min": 3,
+          "mensagem": "Turno único",
+          "pular_sorteio": true
+        },
+        {
+          "max": 2,
+          "min": 2,
+          "mensagem": "Melhor de 3 partidas",
+          "pular_sorteio": true
+        },
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 423,
+      "nome": "Tênis de Mesa Masculino Cat. C",
+      "grupo": null,
+      "tipo": "grupos",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 48,
+          "nome": "Assis",
+          "subtitulo": null
+        },
+        {
+          "id": 49,
+          "nome": "Atibaia",
+          "subtitulo": null
+        },
+        {
+          "id": 70,
+          "nome": "Bebedouro",
+          "subtitulo": null
+        },
+        {
+          "id": 75,
+          "nome": "Birigui",
+          "subtitulo": null
+        },
+        {
+          "id": 148,
+          "nome": "Cravinhos",
+          "subtitulo": null
+        },
+        {
+          "id": 277,
+          "nome": "Itupeva",
+          "subtitulo": null
+        },
+        {
+          "id": 403,
+          "nome": "Paraguaçu Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 448,
+          "nome": "Poá",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 437,
+          "posicao": 1
+        },
+        {
+          "participanteId": 277,
+          "posicao": 2
+        },
+        {
+          "participanteId": 590,
+          "posicao": 3
+        },
+        {
+          "participanteId": 70,
+          "posicao": 4
+        },
+        {
+          "participanteId": 549,
+          "posicao": 5
+        },
+        {
+          "participanteId": 48,
+          "posicao": 6
+        },
+        {
+          "participanteId": 391,
+          "posicao": 7
+        },
+        {
+          "participanteId": 307,
+          "posicao": 8
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 5,
+          "min": 3,
+          "mensagem": "Turno único",
+          "pular_sorteio": true
+        },
+        {
+          "max": 2,
+          "min": 2,
+          "mensagem": "Melhor de 3 partidas",
+          "pular_sorteio": true
+        },
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 404,
+      "nome": "Tênis Feminino Duplas Cat. A",
+      "grupo": null,
+      "tipo": "chaves",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 17,
+          "nome": "Álvares Machado",
+          "subtitulo": null
+        },
+        {
+          "id": 309,
+          "nome": "Lins",
+          "subtitulo": null
+        },
+        {
+          "id": 448,
+          "nome": "Poá",
+          "subtitulo": null
+        },
+        {
+          "id": 561,
+          "nome": "São José do Rio Preto",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 110,
+          "posicao": 1
+        },
+        {
+          "participanteId": 448,
+          "posicao": 2
+        },
+        {
+          "participanteId": 586,
+          "posicao": 3
+        },
+        {
+          "participanteId": 306,
+          "posicao": 4
+        },
+        {
+          "participanteId": 17,
+          "posicao": 5
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 353,
+      "nome": "Tênis Feminino Duplas Cat. B",
+      "grupo": null,
+      "tipo": "chaves",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 309,
+          "nome": "Lins",
+          "subtitulo": null
+        },
+        {
+          "id": 394,
+          "nome": "Ourinhos",
+          "subtitulo": null
+        },
+        {
+          "id": 561,
+          "nome": "São José do Rio Preto",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 561,
+          "posicao": 1
+        },
+        {
+          "participanteId": 297,
+          "posicao": 2
+        },
+        {
+          "participanteId": 562,
+          "posicao": 3
+        },
+        {
+          "participanteId": 549,
+          "posicao": 4
+        },
+        {
+          "participanteId": 110,
+          "posicao": 5
+        },
+        {
+          "participanteId": 17,
+          "posicao": 6
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 405,
+      "nome": "Tênis Feminino Duplas Cat. C",
+      "grupo": null,
+      "tipo": "chaves",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 309,
+          "nome": "Lins",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 87,
+          "posicao": 1
+        },
+        {
+          "participanteId": 17,
+          "posicao": 2
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 354,
+      "nome": "Tênis Feminino Individual Cat. A",
+      "grupo": null,
+      "tipo": "chaves",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 53,
+          "nome": "Avaré",
+          "subtitulo": null
+        },
+        {
+          "id": 216,
+          "nome": "Guarulhos",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 567,
+          "nome": "São Paulo",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 271,
+          "posicao": 1
+        },
+        {
+          "participanteId": 33,
+          "posicao": 2
+        },
+        {
+          "participanteId": 562,
+          "posicao": 3
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 359,
+      "nome": "Tênis Feminino Individual Cat. B",
+      "grupo": null,
+      "tipo": "chaves",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 182,
+          "nome": "Fernandópolis",
+          "subtitulo": null
+        },
+        {
+          "id": 238,
+          "nome": "Ilhabela",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 513,
+          "nome": "Salto Grande",
+          "subtitulo": null
+        },
+        {
+          "id": 567,
+          "nome": "São Paulo",
+          "subtitulo": null
+        },
+        {
+          "id": 581,
+          "nome": "Sertãozinho",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 513,
+          "posicao": 1
+        },
+        {
+          "participanteId": 567,
+          "posicao": 2
+        },
+        {
+          "participanteId": 238,
+          "posicao": 3
+        },
+        {
+          "participanteId": 437,
+          "posicao": 4
+        },
+        {
+          "participanteId": 586,
+          "posicao": 5
+        },
+        {
+          "participanteId": 631,
+          "posicao": 6
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 360,
+      "nome": "Tênis Feminino Individual Cat. C",
+      "grupo": null,
+      "tipo": "chaves",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 567,
+          "nome": "São Paulo",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 586,
+          "posicao": 1
+        },
+        {
+          "participanteId": 215,
+          "posicao": 2
+        },
+        {
+          "participanteId": 348,
+          "posicao": 3
+        },
+        {
+          "participanteId": 285,
+          "posicao": 4
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 361,
+      "nome": "Tênis Masculino Duplas Cat. A",
+      "grupo": null,
+      "tipo": "chaves",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 17,
+          "nome": "Álvares Machado",
+          "subtitulo": null
+        },
+        {
+          "id": 110,
+          "nome": "Campinas",
+          "subtitulo": null
+        },
+        {
+          "id": 491,
+          "nome": "Ribeirão Preto",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 553,
+          "posicao": 1
+        },
+        {
+          "participanteId": 549,
+          "posicao": 2
+        },
+        {
+          "participanteId": 110,
+          "posicao": 3
+        },
+        {
+          "participanteId": 448,
+          "posicao": 4
+        },
+        {
+          "participanteId": 87,
+          "posicao": 5
+        },
+        {
+          "participanteId": 189,
+          "posicao": 6
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 363,
+      "nome": "Tênis Masculino Duplas Cat. B",
+      "grupo": null,
+      "tipo": "chaves",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 448,
+          "posicao": 1
+        },
+        {
+          "participanteId": 421,
+          "posicao": 2
+        },
+        {
+          "participanteId": 277,
+          "posicao": 3
+        },
+        {
+          "participanteId": 8,
+          "posicao": 4
+        },
+        {
+          "participanteId": 549,
+          "posicao": 5
+        },
+        {
+          "participanteId": 581,
+          "posicao": 6
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 365,
+      "nome": "Tênis Masculino Duplas Cat. C",
+      "grupo": null,
+      "tipo": "chaves",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 17,
+          "nome": "Álvares Machado",
+          "subtitulo": null
+        },
+        {
+          "id": 88,
+          "nome": "Bragança Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 567,
+          "nome": "São Paulo",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 586,
+          "posicao": 1
+        },
+        {
+          "participanteId": 549,
+          "posicao": 2
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 366,
+      "nome": "Tênis Masculino Individual Cat. A",
+      "grupo": null,
+      "tipo": "chaves",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 309,
+          "nome": "Lins",
+          "subtitulo": null
+        },
+        {
+          "id": 581,
+          "nome": "Sertãozinho",
+          "subtitulo": null
+        },
+        {
+          "id": 633,
+          "nome": "Valinhos",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 562,
+          "posicao": 1
+        },
+        {
+          "participanteId": 309,
+          "posicao": 2
+        },
+        {
+          "participanteId": 526,
+          "posicao": 3
+        },
+        {
+          "participanteId": 633,
+          "posicao": 4
+        },
+        {
+          "participanteId": 586,
+          "posicao": 5
+        },
+        {
+          "participanteId": 332,
+          "posicao": 6
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 373,
+      "nome": "Tênis Masculino Individual Cat. B",
+      "grupo": null,
+      "tipo": "chaves",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 277,
+          "nome": "Itupeva",
+          "subtitulo": null
+        },
+        {
+          "id": 309,
+          "nome": "Lins",
+          "subtitulo": null
+        },
+        {
+          "id": 468,
+          "nome": "Presidente Prudente",
+          "subtitulo": null
+        },
+        {
+          "id": 526,
+          "nome": "Santa Fé do Sul",
+          "subtitulo": null
+        },
+        {
+          "id": 633,
+          "nome": "Valinhos",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 598,
+          "posicao": 1
+        },
+        {
+          "participanteId": 70,
+          "posicao": 2
+        },
+        {
+          "participanteId": 567,
+          "posicao": 3
+        },
+        {
+          "participanteId": 586,
+          "posicao": 4
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 367,
+      "nome": "Tênis Masculino Individual Cat. C",
+      "grupo": null,
+      "tipo": "chaves",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 48,
+          "nome": "Assis",
+          "subtitulo": null
+        },
+        {
+          "id": 97,
+          "nome": "Cabreúva",
+          "subtitulo": null
+        },
+        {
+          "id": 122,
+          "nome": "Caraguatatuba",
+          "subtitulo": null
+        },
+        {
+          "id": 503,
+          "nome": "Rubinéia",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 215,
+          "posicao": 1
+        },
+        {
+          "participanteId": 562,
+          "posicao": 2
+        },
+        {
+          "participanteId": 271,
+          "posicao": 3
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 417,
+      "nome": "Truco Feminino",
+      "grupo": null,
+      "tipo": "grupos",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 64,
+          "nome": "Barretos",
+          "subtitulo": null
+        },
+        {
+          "id": 309,
+          "nome": "Lins",
+          "subtitulo": null
+        },
+        {
+          "id": 479,
+          "nome": "Regente Feijó",
+          "subtitulo": null
+        },
+        {
+          "id": 562,
+          "nome": "São José dos Campos",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 397,
+          "posicao": 1
+        },
+        {
+          "participanteId": 67,
+          "posicao": 2
+        },
+        {
+          "participanteId": 431,
+          "posicao": 3
+        },
+        {
+          "participanteId": 609,
+          "posicao": 4
+        },
+        {
+          "participanteId": 463,
+          "posicao": 5
+        },
+        {
+          "participanteId": 75,
+          "posicao": 6
+        },
+        {
+          "participanteId": 458,
+          "posicao": 7
+        },
+        {
+          "participanteId": 70,
+          "posicao": 8
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 5,
+          "min": 3,
+          "mensagem": "Turno único",
+          "pular_sorteio": true
+        },
+        {
+          "max": 2,
+          "min": 2,
+          "mensagem": "Melhor de 3 partidas",
+          "pular_sorteio": true
+        },
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 416,
+      "nome": "Truco Masculino",
+      "grupo": null,
+      "tipo": "grupos",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 48,
+          "nome": "Assis",
+          "subtitulo": null
+        },
+        {
+          "id": 53,
+          "nome": "Avaré",
+          "subtitulo": null
+        },
+        {
+          "id": 99,
+          "nome": "Cachoeira Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 103,
+          "nome": "Caieiras",
+          "subtitulo": null
+        },
+        {
+          "id": 148,
+          "nome": "Cravinhos",
+          "subtitulo": null
+        },
+        {
+          "id": 278,
+          "nome": "Ituverava",
+          "subtitulo": null
+        },
+        {
+          "id": 287,
+          "nome": "Jandira",
+          "subtitulo": null
+        },
+        {
+          "id": 307,
+          "nome": "Limeira",
+          "subtitulo": null
+        },
+        {
+          "id": 373,
+          "nome": "Nova Canaã Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 524,
+          "nome": "Santa Cruz do Rio Pardo",
+          "subtitulo": null
+        },
+        {
+          "id": 532,
+          "nome": "Santa Rita do Passa Quatro",
+          "subtitulo": null
+        },
+        {
+          "id": 551,
+          "nome": "São Carlos",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        },
+        {
+          "id": 599,
+          "nome": "Tanabi",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 504,
+          "posicao": 1
+        },
+        {
+          "participanteId": 64,
+          "posicao": 2
+        },
+        {
+          "participanteId": 346,
+          "posicao": 3
+        },
+        {
+          "participanteId": 307,
+          "posicao": 4
+        },
+        {
+          "participanteId": 553,
+          "posicao": 5
+        },
+        {
+          "participanteId": 636,
+          "posicao": 6
+        },
+        {
+          "participanteId": 316,
+          "posicao": 7
+        },
+        {
+          "participanteId": 53,
+          "posicao": 8
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 5,
+          "min": 3,
+          "mensagem": "Turno único",
+          "pular_sorteio": true
+        },
+        {
+          "max": 2,
+          "min": 2,
+          "mensagem": "Melhor de 3 partidas",
+          "pular_sorteio": true
+        },
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 409,
+      "nome": "Voleibol Feminino Cat. A",
+      "grupo": null,
+      "tipo": "grupos",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 48,
+          "nome": "Assis",
+          "subtitulo": null
+        },
+        {
+          "id": 125,
+          "nome": "Casa Branca",
+          "subtitulo": null
+        },
+        {
+          "id": 347,
+          "nome": "Mogi das Cruzes",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 463,
+          "nome": "Praia Grande",
+          "subtitulo": null
+        },
+        {
+          "id": 511,
+          "nome": "Salto",
+          "subtitulo": null
+        },
+        {
+          "id": 547,
+          "nome": "Santos",
+          "subtitulo": null
+        },
+        {
+          "id": 561,
+          "nome": "São José do Rio Preto",
+          "subtitulo": null
+        },
+        {
+          "id": 562,
+          "nome": "São José dos Campos",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        },
+        {
+          "id": 621,
+          "nome": "Tupã",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 463,
+          "posicao": 1
+        },
+        {
+          "participanteId": 547,
+          "posicao": 2
+        },
+        {
+          "participanteId": 443,
+          "posicao": 3
+        },
+        {
+          "participanteId": 347,
+          "posicao": 4
+        },
+        {
+          "participanteId": 70,
+          "posicao": 5
+        },
+        {
+          "participanteId": 511,
+          "posicao": 6
+        },
+        {
+          "participanteId": 414,
+          "posicao": 7
+        },
+        {
+          "participanteId": 50,
+          "posicao": 8
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 5,
+          "min": 3,
+          "mensagem": "Turno único",
+          "pular_sorteio": true
+        },
+        {
+          "max": 2,
+          "min": 2,
+          "mensagem": "Melhor de 3 partidas",
+          "pular_sorteio": true
+        },
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 421,
+      "nome": "Voleibol Feminino Cat. B",
+      "grupo": null,
+      "tipo": "grupos",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 48,
+          "nome": "Assis",
+          "subtitulo": null
+        },
+        {
+          "id": 125,
+          "nome": "Casa Branca",
+          "subtitulo": null
+        },
+        {
+          "id": 347,
+          "nome": "Mogi das Cruzes",
+          "subtitulo": null
+        },
+        {
+          "id": 431,
+          "nome": "Pindamonhangaba",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 463,
+          "nome": "Praia Grande",
+          "subtitulo": null
+        },
+        {
+          "id": 479,
+          "nome": "Regente Feijó",
+          "subtitulo": null
+        },
+        {
+          "id": 491,
+          "nome": "Ribeirão Preto",
+          "subtitulo": null
+        },
+        {
+          "id": 547,
+          "nome": "Santos",
+          "subtitulo": null
+        },
+        {
+          "id": 581,
+          "nome": "Sertãozinho",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        },
+        {
+          "id": 599,
+          "nome": "Tanabi",
+          "subtitulo": null
+        },
+        {
+          "id": 621,
+          "nome": "Tupã",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 463,
+          "posicao": 1
+        },
+        {
+          "participanteId": 110,
+          "posicao": 2
+        },
+        {
+          "participanteId": 215,
+          "posicao": 3
+        },
+        {
+          "participanteId": 48,
+          "posicao": 4
+        },
+        {
+          "participanteId": 26,
+          "posicao": 5
+        },
+        {
+          "participanteId": 562,
+          "posicao": 6
+        },
+        {
+          "participanteId": 599,
+          "posicao": 7
+        },
+        {
+          "participanteId": 586,
+          "posicao": 8
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 5,
+          "min": 3,
+          "mensagem": "Turno único",
+          "pular_sorteio": true
+        },
+        {
+          "max": 2,
+          "min": 2,
+          "mensagem": "Melhor de 3 partidas",
+          "pular_sorteio": true
+        },
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 408,
+      "nome": "Voleibol Masculino Cat. A",
+      "grupo": null,
+      "tipo": "grupos",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 189,
+          "nome": "Franca",
+          "subtitulo": null
+        },
+        {
+          "id": 297,
+          "nome": "Jundiaí",
+          "subtitulo": null
+        },
+        {
+          "id": 306,
+          "nome": "Lençóis Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 307,
+          "nome": "Limeira",
+          "subtitulo": null
+        },
+        {
+          "id": 393,
+          "nome": "Osvaldo Cruz",
+          "subtitulo": null
+        },
+        {
+          "id": 431,
+          "nome": "Pindamonhangaba",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 463,
+          "nome": "Praia Grande",
+          "subtitulo": null
+        },
+        {
+          "id": 468,
+          "nome": "Presidente Prudente",
+          "subtitulo": null
+        },
+        {
+          "id": 561,
+          "nome": "São José do Rio Preto",
+          "subtitulo": null
+        },
+        {
+          "id": 599,
+          "nome": "Tanabi",
+          "subtitulo": null
+        },
+        {
+          "id": 621,
+          "nome": "Tupã",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 70,
+          "posicao": 1
+        },
+        {
+          "participanteId": 348,
+          "posicao": 2
+        },
+        {
+          "participanteId": 463,
+          "posicao": 3
+        },
+        {
+          "participanteId": 431,
+          "posicao": 4
+        },
+        {
+          "participanteId": 468,
+          "posicao": 5
+        },
+        {
+          "participanteId": 189,
+          "posicao": 6
+        },
+        {
+          "participanteId": 297,
+          "posicao": 7
+        },
+        {
+          "participanteId": 307,
+          "posicao": 8
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 5,
+          "min": 3,
+          "mensagem": "Turno único",
+          "pular_sorteio": true
+        },
+        {
+          "max": 2,
+          "min": 2,
+          "mensagem": "Melhor de 3 partidas",
+          "pular_sorteio": true
+        },
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 420,
+      "nome": "Voleibol Masculino Cat. B",
+      "grupo": null,
+      "tipo": "grupos",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 116,
+          "nome": "Cândido Mota",
+          "subtitulo": null
+        },
+        {
+          "id": 189,
+          "nome": "Franca",
+          "subtitulo": null
+        },
+        {
+          "id": 210,
+          "nome": "Guararapes",
+          "subtitulo": null
+        },
+        {
+          "id": 215,
+          "nome": "Guarujá",
+          "subtitulo": null
+        },
+        {
+          "id": 297,
+          "nome": "Jundiaí",
+          "subtitulo": null
+        },
+        {
+          "id": 380,
+          "nome": "Nova Odessa",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 463,
+          "nome": "Praia Grande",
+          "subtitulo": null
+        },
+        {
+          "id": 468,
+          "nome": "Presidente Prudente",
+          "subtitulo": null
+        },
+        {
+          "id": 561,
+          "nome": "São José do Rio Preto",
+          "subtitulo": null
+        },
+        {
+          "id": 562,
+          "nome": "São José dos Campos",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        },
+        {
+          "id": 621,
+          "nome": "Tupã",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [
+        {
+          "participanteId": 348,
+          "posicao": 1
+        },
+        {
+          "participanteId": 458,
+          "posicao": 2
+        },
+        {
+          "participanteId": 463,
+          "posicao": 3
+        },
+        {
+          "participanteId": 297,
+          "posicao": 4
+        },
+        {
+          "participanteId": 586,
+          "posicao": 5
+        },
+        {
+          "participanteId": 437,
+          "posicao": 6
+        },
+        {
+          "participanteId": 561,
+          "posicao": 7
+        },
+        {
+          "participanteId": 280,
+          "posicao": 8
+        }
+      ],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": [
+        {
+          "max": 5,
+          "min": 3,
+          "mensagem": "Turno único",
+          "pular_sorteio": true
+        },
+        {
+          "max": 2,
+          "min": 2,
+          "mensagem": "Melhor de 3 partidas",
+          "pular_sorteio": true
+        },
+        {
+          "max": 1,
+          "min": 1,
+          "mensagem": "Classificado",
+          "pular_sorteio": true
+        }
+      ]
+    },
+    {
+      "id": 368,
+      "nome": "Xadrez Feminino",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 2,
+          "nome": "Adamantina",
+          "subtitulo": null
+        },
+        {
+          "id": 88,
+          "nome": "Bragança Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 99,
+          "nome": "Cachoeira Paulista",
+          "subtitulo": null
+        },
+        {
+          "id": 216,
+          "nome": "Guarulhos",
+          "subtitulo": null
+        },
+        {
+          "id": 259,
+          "nome": "Itapetininga",
+          "subtitulo": null
+        },
+        {
+          "id": 294,
+          "nome": "José Bonifácio",
+          "subtitulo": null
+        },
+        {
+          "id": 437,
+          "nome": "Piracicaba",
+          "subtitulo": null
+        },
+        {
+          "id": 495,
+          "nome": "Rio Claro",
+          "subtitulo": null
+        },
+        {
+          "id": 561,
+          "nome": "São José do Rio Preto",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    },
+    {
+      "id": 377,
+      "nome": "Xadrez Masculino",
+      "grupo": null,
+      "tipo": "especifico",
+      "status": "aguardando",
+      "seed": null,
+      "anfitriaoId": 621,
+      "participantes": [
+        {
+          "id": 69,
+          "nome": "Bauru",
+          "subtitulo": null
+        },
+        {
+          "id": 110,
+          "nome": "Campinas",
+          "subtitulo": null
+        },
+        {
+          "id": 116,
+          "nome": "Cândido Mota",
+          "subtitulo": null
+        },
+        {
+          "id": 280,
+          "nome": "Jaboticabal",
+          "subtitulo": null
+        },
+        {
+          "id": 528,
+          "nome": "Santa Isabel",
+          "subtitulo": null
+        },
+        {
+          "id": 581,
+          "nome": "Sertãozinho",
+          "subtitulo": null
+        },
+        {
+          "id": 586,
+          "nome": "Sorocaba",
+          "subtitulo": null
+        },
+        {
+          "id": 621,
+          "nome": "Tupã",
+          "subtitulo": null
+        }
+      ],
+      "campeoes": [],
+      "cabecasPids": [],
+      "resultado": null,
+      "mensagens_inscritos": []
+    }
+  ]
+}
