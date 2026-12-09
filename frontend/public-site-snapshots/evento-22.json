@@ -7,7 +7,7 @@
   "local": ".",
   "data": "2026-12-10T18:00:00.000Z",
   "organizador": ".",
-  "publicadoEm": "2026-12-09T18:16:44.893Z",
+  "publicadoEm": "2026-12-09T19:25:33.893Z",
   "dataInicio": null,
   "dataFim": null,
   "boletins": [],
@@ -1422,8 +1422,8 @@
       "nome": "Basquete 3x3 Feminino Cat. A",
       "grupo": null,
       "tipo": "grupos",
-      "status": "aguardando",
-      "seed": null,
+      "status": "sorteado",
+      "seed": "5882fec076f38ffb",
       "anfitriaoId": 621,
       "participantes": [
         {
@@ -1501,8 +1501,34 @@
           "posicao": 8
         }
       ],
-      "cabecasPids": [],
-      "resultado": null,
+      "cabecasPids": [
+        49,
+        586
+      ],
+      "resultado": {
+        "grupos": [
+          {
+            "letra": "A",
+            "participantes": [
+              49,
+              437,
+              562,
+              53
+            ]
+          },
+          {
+            "letra": "B",
+            "participantes": [
+              586,
+              189,
+              599,
+              330
+            ]
+          }
+        ],
+        "regra_id": 598,
+        "classificados_por_grupo": 2
+      },
       "mensagens_inscritos": [
         {
           "max": 5,
@@ -1609,8 +1635,8 @@
       "nome": "Basquete 3x3 Masculino Cat. A",
       "grupo": null,
       "tipo": "grupos",
-      "status": "aguardando",
-      "seed": null,
+      "status": "sorteado",
+      "seed": "2547344d59c5a36a",
       "anfitriaoId": 621,
       "participantes": [
         {
@@ -1683,8 +1709,33 @@
           "posicao": 8
         }
       ],
-      "cabecasPids": [],
-      "resultado": null,
+      "cabecasPids": [
+        586,
+        448
+      ],
+      "resultado": {
+        "grupos": [
+          {
+            "letra": "A",
+            "participantes": [
+              586,
+              17,
+              49,
+              437
+            ]
+          },
+          {
+            "letra": "B",
+            "participantes": [
+              448,
+              148,
+              64
+            ]
+          }
+        ],
+        "regra_id": 597,
+        "classificados_por_grupo": 2
+      },
       "mensagens_inscritos": [
         {
           "max": 5,
@@ -1790,8 +1841,8 @@
       "nome": "Bocha Rafa Masculino ou Misto",
       "grupo": null,
       "tipo": "grupos",
-      "status": "aguardando",
-      "seed": null,
+      "status": "sorteado",
+      "seed": "f2af095d69310a77",
       "anfitriaoId": 621,
       "participantes": [
         {
@@ -1894,8 +1945,50 @@
           "posicao": 8
         }
       ],
-      "cabecasPids": [],
-      "resultado": null,
+      "cabecasPids": [
+        586,
+        91,
+        621
+      ],
+      "resultado": {
+        "grupos": [
+          {
+            "letra": "A",
+            "participantes": [
+              586,
+              75,
+              103
+            ]
+          },
+          {
+            "letra": "B",
+            "participantes": [
+              91,
+              547,
+              598
+            ]
+          },
+          {
+            "letra": "C",
+            "participantes": [
+              621,
+              510,
+              48
+            ]
+          },
+          {
+            "letra": "D",
+            "participantes": [
+              551,
+              189,
+              212,
+              553
+            ]
+          }
+        ],
+        "regra_id": 603,
+        "classificados_por_grupo": 2
+      },
       "mensagens_inscritos": [
         {
           "max": 5,
@@ -1922,8 +2015,8 @@
       "nome": "Buraco Feminino",
       "grupo": null,
       "tipo": "grupos",
-      "status": "aguardando",
-      "seed": null,
+      "status": "sorteado",
+      "seed": "b47929f97320ae0d",
       "anfitriaoId": 621,
       "participantes": [
         {
@@ -2021,8 +2114,48 @@
           "posicao": 8
         }
       ],
-      "cabecasPids": [],
-      "resultado": null,
+      "cabecasPids": [
+        586,
+        540
+      ],
+      "resultado": {
+        "grupos": [
+          {
+            "letra": "A",
+            "participantes": [
+              586,
+              562,
+              547
+            ]
+          },
+          {
+            "letra": "B",
+            "participantes": [
+              540,
+              526,
+              331
+            ]
+          },
+          {
+            "letra": "C",
+            "participantes": [
+              88,
+              414,
+              67
+            ]
+          },
+          {
+            "letra": "D",
+            "participantes": [
+              437,
+              116,
+              122
+            ]
+          }
+        ],
+        "regra_id": 602,
+        "classificados_por_grupo": 2
+      },
       "mensagens_inscritos": [
         {
           "max": 5,
@@ -2049,8 +2182,8 @@
       "nome": "Buraco Masculino",
       "grupo": null,
       "tipo": "grupos",
-      "status": "aguardando",
-      "seed": null,
+      "status": "sorteado",
+      "seed": "e039ef323f216be6",
       "anfitriaoId": 621,
       "participantes": [
         {
@@ -2133,8 +2266,39 @@
           "posicao": 8
         }
       ],
-      "cabecasPids": [],
-      "resultado": null,
+      "cabecasPids": [
+        567
+      ],
+      "resultado": {
+        "grupos": [
+          {
+            "letra": "A",
+            "participantes": [
+              567,
+              414,
+              127
+            ]
+          },
+          {
+            "letra": "B",
+            "participantes": [
+              514,
+              29,
+              510
+            ]
+          },
+          {
+            "letra": "C",
+            "participantes": [
+              278,
+              600,
+              641
+            ]
+          }
+        ],
+        "regra_id": 599,
+        "classificados_por_grupo": 2
+      },
       "mensagens_inscritos": [
         {
           "max": 5,
@@ -2161,8 +2325,8 @@
       "nome": "Coreografia Cat. A",
       "grupo": null,
       "tipo": "ordem_entrada",
-      "status": "aguardando",
-      "seed": null,
+      "status": "sorteado",
+      "seed": "f1d58715f41c90a8",
       "anfitriaoId": 621,
       "participantes": [
         {
@@ -2208,7 +2372,18 @@
       ],
       "campeoes": [],
       "cabecasPids": [],
-      "resultado": null,
+      "resultado": {
+        "ordem": [
+          38,
+          112,
+          354,
+          607,
+          586,
+          127,
+          463,
+          285
+        ]
+      },
       "mensagens_inscritos": []
     },
     {
@@ -2216,8 +2391,8 @@
       "nome": "Coreografia Cat. B",
       "grupo": null,
       "tipo": "ordem_entrada",
-      "status": "aguardando",
-      "seed": null,
+      "status": "sorteado",
+      "seed": "47ffd0ffd0a3d2c0",
       "anfitriaoId": 621,
       "participantes": [
         {
@@ -2278,7 +2453,21 @@
       ],
       "campeoes": [],
       "cabecasPids": [],
-      "resultado": null,
+      "resultado": {
+        "ordem": [
+          189,
+          111,
+          110,
+          562,
+          2,
+          87,
+          620,
+          48,
+          216,
+          390,
+          66
+        ]
+      },
       "mensagens_inscritos": []
     },
     {
@@ -2641,8 +2830,8 @@
       "nome": "Dominó Feminino",
       "grupo": null,
       "tipo": "grupos",
-      "status": "aguardando",
-      "seed": null,
+      "status": "sorteado",
+      "seed": "01d4b5c9b85981eb",
       "anfitriaoId": 621,
       "participantes": [
         {
@@ -2730,8 +2919,42 @@
           "posicao": 8
         }
       ],
-      "cabecasPids": [],
-      "resultado": null,
+      "cabecasPids": [
+        324,
+        537,
+        621
+      ],
+      "resultado": {
+        "grupos": [
+          {
+            "letra": "A",
+            "participantes": [
+              324,
+              287,
+              532
+            ]
+          },
+          {
+            "letra": "B",
+            "participantes": [
+              537,
+              514,
+              243
+            ]
+          },
+          {
+            "letra": "C",
+            "participantes": [
+              621,
+              307,
+              87,
+              184
+            ]
+          }
+        ],
+        "regra_id": 600,
+        "classificados_por_grupo": 2
+      },
       "mensagens_inscritos": [
         {
           "max": 5,
@@ -2758,8 +2981,8 @@
       "nome": "Dominó Masculino",
       "grupo": null,
       "tipo": "grupos",
-      "status": "aguardando",
-      "seed": null,
+      "status": "sorteado",
+      "seed": "cfdb001e64f9afa8",
       "anfitriaoId": 621,
       "participantes": [
         {
@@ -2852,8 +3075,43 @@
           "posicao": 8
         }
       ],
-      "cabecasPids": [],
-      "resultado": null,
+      "cabecasPids": [
+        344,
+        514,
+        621
+      ],
+      "resultado": {
+        "grupos": [
+          {
+            "letra": "A",
+            "participantes": [
+              344,
+              287,
+              79
+            ]
+          },
+          {
+            "letra": "B",
+            "participantes": [
+              514,
+              523,
+              251,
+              568
+            ]
+          },
+          {
+            "letra": "C",
+            "participantes": [
+              621,
+              373,
+              586,
+              5
+            ]
+          }
+        ],
+        "regra_id": 601,
+        "classificados_por_grupo": 2
+      },
       "mensagens_inscritos": [
         {
           "max": 5,
@@ -2880,8 +3138,8 @@
       "nome": "Malha Masculino ou Misto",
       "grupo": null,
       "tipo": "grupos",
-      "status": "aguardando",
-      "seed": null,
+      "status": "sorteado",
+      "seed": "013739ea7cbf62a8",
       "anfitriaoId": 621,
       "participantes": [
         {
@@ -2984,8 +3242,49 @@
           "posicao": 8
         }
       ],
-      "cabecasPids": [],
-      "resultado": null,
+      "cabecasPids": [
+        562,
+        621
+      ],
+      "resultado": {
+        "grupos": [
+          {
+            "letra": "A",
+            "participantes": [
+              562,
+              342,
+              232
+            ]
+          },
+          {
+            "letra": "B",
+            "participantes": [
+              621,
+              189,
+              88
+            ]
+          },
+          {
+            "letra": "C",
+            "participantes": [
+              463,
+              565,
+              567,
+              513
+            ]
+          },
+          {
+            "letra": "D",
+            "participantes": [
+              424,
+              297,
+              48
+            ]
+          }
+        ],
+        "regra_id": 603,
+        "classificados_por_grupo": 2
+      },
       "mensagens_inscritos": [
         {
           "max": 5,
