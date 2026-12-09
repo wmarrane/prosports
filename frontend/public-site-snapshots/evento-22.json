@@ -7,7 +7,7 @@
   "local": ".",
   "data": "2026-12-10T18:00:00.000Z",
   "organizador": ".",
-  "publicadoEm": "2026-12-09T19:53:01.575Z",
+  "publicadoEm": "2026-12-09T20:03:55.277Z",
   "dataInicio": null,
   "dataFim": null,
   "boletins": [],
@@ -6007,8 +6007,8 @@
       "nome": "Tênis Masculino Individual Cat. B",
       "grupo": null,
       "tipo": "chaves",
-      "status": "aguardando",
-      "seed": null,
+      "status": "sorteado",
+      "seed": "add424ba6bd39227",
       "anfitriaoId": 621,
       "participantes": [
         {
@@ -6056,7 +6056,62 @@
         }
       ],
       "cabecasPids": [],
-      "resultado": null,
+      "resultado": {
+        "size": 5,
+        "slots": [
+          277,
+          468,
+          633,
+          526,
+          309
+        ],
+        "byePositions": [
+          1
+        ],
+        "matchesGraph": {
+          "final": "J5",
+          "matches": [
+            {
+              "id": "J1",
+              "top": "P2",
+              "round": 1,
+              "bottom": "P3"
+            },
+            {
+              "id": "J2",
+              "top": "V:B1",
+              "round": 2,
+              "bottom": "V:J1"
+            },
+            {
+              "id": "J3",
+              "top": "P4",
+              "round": 1,
+              "bottom": "P5"
+            },
+            {
+              "id": "J5",
+              "top": "V:J2",
+              "round": 3,
+              "bottom": "V:J3"
+            },
+            {
+              "id": "J4",
+              "top": "L:J2",
+              "round": 3,
+              "bottom": "L:J3"
+            },
+            {
+              "id": "B1",
+              "top": "P1",
+              "round": 1,
+              "bottom": "BYE"
+            }
+          ],
+          "thirdPlace": "J4"
+        },
+        "metadesIgnoradas": []
+      },
       "mensagens_inscritos": [
         {
           "max": 1,
@@ -6071,8 +6126,8 @@
       "nome": "Tênis Masculino Individual Cat. C",
       "grupo": null,
       "tipo": "chaves",
-      "status": "aguardando",
-      "seed": null,
+      "status": "sorteado",
+      "seed": "0c64034824243aa0",
       "anfitriaoId": 621,
       "participantes": [
         {
@@ -6111,7 +6166,47 @@
         }
       ],
       "cabecasPids": [],
-      "resultado": null,
+      "resultado": {
+        "size": 4,
+        "slots": [
+          122,
+          97,
+          48,
+          503
+        ],
+        "byePositions": [],
+        "matchesGraph": {
+          "final": "J4",
+          "matches": [
+            {
+              "id": "J1",
+              "top": "P1",
+              "round": 1,
+              "bottom": "P2"
+            },
+            {
+              "id": "J2",
+              "top": "P3",
+              "round": 1,
+              "bottom": "P4"
+            },
+            {
+              "id": "J4",
+              "top": "V:J1",
+              "round": 2,
+              "bottom": "V:J2"
+            },
+            {
+              "id": "J3",
+              "top": "L:J1",
+              "round": 2,
+              "bottom": "L:J2"
+            }
+          ],
+          "thirdPlace": "J3"
+        },
+        "metadesIgnoradas": []
+      },
       "mensagens_inscritos": [
         {
           "max": 1,
@@ -6218,8 +6313,8 @@
       "nome": "Truco Masculino",
       "grupo": null,
       "tipo": "grupos",
-      "status": "aguardando",
-      "seed": null,
+      "status": "sorteado",
+      "seed": "97d0cefffcc0e1d7",
       "anfitriaoId": 621,
       "participantes": [
         {
@@ -6327,8 +6422,50 @@
           "posicao": 8
         }
       ],
-      "cabecasPids": [],
-      "resultado": null,
+      "cabecasPids": [
+        307,
+        53
+      ],
+      "resultado": {
+        "grupos": [
+          {
+            "letra": "A",
+            "participantes": [
+              307,
+              373,
+              148,
+              586
+            ]
+          },
+          {
+            "letra": "B",
+            "participantes": [
+              53,
+              532,
+              551
+            ]
+          },
+          {
+            "letra": "C",
+            "participantes": [
+              287,
+              99,
+              278
+            ]
+          },
+          {
+            "letra": "D",
+            "participantes": [
+              48,
+              103,
+              524,
+              599
+            ]
+          }
+        ],
+        "regra_id": 604,
+        "classificados_por_grupo": 2
+      },
       "mensagens_inscritos": [
         {
           "max": 5,
@@ -6355,8 +6492,8 @@
       "nome": "Voleibol Feminino Cat. A",
       "grupo": null,
       "tipo": "grupos",
-      "status": "aguardando",
-      "seed": null,
+      "status": "sorteado",
+      "seed": "0bd53165d3ab4db3",
       "anfitriaoId": 621,
       "participantes": [
         {
@@ -6449,8 +6586,43 @@
           "posicao": 8
         }
       ],
-      "cabecasPids": [],
-      "resultado": null,
+      "cabecasPids": [
+        463,
+        547,
+        621
+      ],
+      "resultado": {
+        "grupos": [
+          {
+            "letra": "A",
+            "participantes": [
+              463,
+              562,
+              586,
+              48
+            ]
+          },
+          {
+            "letra": "B",
+            "participantes": [
+              547,
+              125,
+              347
+            ]
+          },
+          {
+            "letra": "C",
+            "participantes": [
+              621,
+              561,
+              437,
+              511
+            ]
+          }
+        ],
+        "regra_id": 601,
+        "classificados_por_grupo": 2
+      },
       "mensagens_inscritos": [
         {
           "max": 5,
@@ -6477,8 +6649,8 @@
       "nome": "Voleibol Feminino Cat. B",
       "grupo": null,
       "tipo": "grupos",
-      "status": "aguardando",
-      "seed": null,
+      "status": "sorteado",
+      "seed": "1723d67295fc66ff",
       "anfitriaoId": 621,
       "participantes": [
         {
@@ -6581,8 +6753,51 @@
           "posicao": 8
         }
       ],
-      "cabecasPids": [],
-      "resultado": null,
+      "cabecasPids": [
+        463,
+        48,
+        599,
+        621
+      ],
+      "resultado": {
+        "grupos": [
+          {
+            "letra": "A",
+            "participantes": [
+              463,
+              347,
+              437
+            ]
+          },
+          {
+            "letra": "B",
+            "participantes": [
+              48,
+              431,
+              586
+            ]
+          },
+          {
+            "letra": "C",
+            "participantes": [
+              599,
+              125,
+              547
+            ]
+          },
+          {
+            "letra": "D",
+            "participantes": [
+              621,
+              491,
+              581,
+              479
+            ]
+          }
+        ],
+        "regra_id": 603,
+        "classificados_por_grupo": 2
+      },
       "mensagens_inscritos": [
         {
           "max": 5,
@@ -6609,8 +6824,8 @@
       "nome": "Voleibol Masculino Cat. A",
       "grupo": null,
       "tipo": "grupos",
-      "status": "aguardando",
-      "seed": null,
+      "status": "sorteado",
+      "seed": "a2e84325a828865a",
       "anfitriaoId": 621,
       "participantes": [
         {
@@ -6708,8 +6923,50 @@
           "posicao": 8
         }
       ],
-      "cabecasPids": [],
-      "resultado": null,
+      "cabecasPids": [
+        463,
+        431,
+        468,
+        621
+      ],
+      "resultado": {
+        "grupos": [
+          {
+            "letra": "A",
+            "participantes": [
+              463,
+              297,
+              307
+            ]
+          },
+          {
+            "letra": "B",
+            "participantes": [
+              431,
+              189,
+              561
+            ]
+          },
+          {
+            "letra": "C",
+            "participantes": [
+              468,
+              306,
+              437
+            ]
+          },
+          {
+            "letra": "D",
+            "participantes": [
+              621,
+              599,
+              393
+            ]
+          }
+        ],
+        "regra_id": 602,
+        "classificados_por_grupo": 2
+      },
       "mensagens_inscritos": [
         {
           "max": 5,
@@ -6736,8 +6993,8 @@
       "nome": "Voleibol Masculino Cat. B",
       "grupo": null,
       "tipo": "grupos",
-      "status": "aguardando",
-      "seed": null,
+      "status": "sorteado",
+      "seed": "98dbcfd1ac29b670",
       "anfitriaoId": 621,
       "participantes": [
         {
@@ -6840,8 +7097,51 @@
           "posicao": 8
         }
       ],
-      "cabecasPids": [],
-      "resultado": null,
+      "cabecasPids": [
+        463,
+        297,
+        586,
+        621
+      ],
+      "resultado": {
+        "grupos": [
+          {
+            "letra": "A",
+            "participantes": [
+              463,
+              215,
+              468
+            ]
+          },
+          {
+            "letra": "B",
+            "participantes": [
+              297,
+              210,
+              116,
+              561
+            ]
+          },
+          {
+            "letra": "C",
+            "participantes": [
+              586,
+              437,
+              562
+            ]
+          },
+          {
+            "letra": "D",
+            "participantes": [
+              621,
+              380,
+              189
+            ]
+          }
+        ],
+        "regra_id": 603,
+        "classificados_por_grupo": 2
+      },
       "mensagens_inscritos": [
         {
           "max": 5,
