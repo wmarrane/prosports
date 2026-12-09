@@ -7,7 +7,7 @@
   "local": ".",
   "data": "2026-12-10T18:00:00.000Z",
   "organizador": ".",
-  "publicadoEm": "2026-12-09T19:25:33.893Z",
+  "publicadoEm": "2026-12-09T19:45:39.687Z",
   "dataInicio": null,
   "dataFim": null,
   "boletins": [],
@@ -3639,6 +3639,11 @@
           "id": 526,
           "nome": "Santa Fé do Sul",
           "subtitulo": null
+        },
+        {
+          "id": 297,
+          "nome": "Jundiaí",
+          "subtitulo": null
         }
       ],
       "campeoes": [],
@@ -4129,8 +4134,8 @@
       "nome": "Tênis de Mesa Feminino Cat. A",
       "grupo": null,
       "tipo": "grupos",
-      "status": "aguardando",
-      "seed": null,
+      "status": "sorteado",
+      "seed": "035a5cccd2beecea",
       "anfitriaoId": 621,
       "participantes": [
         {
@@ -4223,8 +4228,43 @@
           "posicao": 8
         }
       ],
-      "cabecasPids": [],
-      "resultado": null,
+      "cabecasPids": [
+        586,
+        75,
+        621
+      ],
+      "resultado": {
+        "grupos": [
+          {
+            "letra": "A",
+            "participantes": [
+              586,
+              562,
+              259,
+              633
+            ]
+          },
+          {
+            "letra": "B",
+            "participantes": [
+              75,
+              290,
+              69,
+              48
+            ]
+          },
+          {
+            "letra": "C",
+            "participantes": [
+              621,
+              38,
+              330
+            ]
+          }
+        ],
+        "regra_id": 601,
+        "classificados_por_grupo": 2
+      },
       "mensagens_inscritos": [
         {
           "max": 5,
@@ -4251,8 +4291,8 @@
       "nome": "Tênis de Mesa Feminino Cat. B",
       "grupo": null,
       "tipo": "grupos",
-      "status": "aguardando",
-      "seed": null,
+      "status": "sorteado",
+      "seed": "e3b10ea18bcadbca",
       "anfitriaoId": 621,
       "participantes": [
         {
@@ -4320,8 +4360,32 @@
           "posicao": 8
         }
       ],
-      "cabecasPids": [],
-      "resultado": null,
+      "cabecasPids": [
+        448,
+        495
+      ],
+      "resultado": {
+        "grupos": [
+          {
+            "letra": "A",
+            "participantes": [
+              448,
+              394,
+              297
+            ]
+          },
+          {
+            "letra": "B",
+            "participantes": [
+              495,
+              17,
+              437
+            ]
+          }
+        ],
+        "regra_id": 596,
+        "classificados_por_grupo": 2
+      },
       "mensagens_inscritos": [
         {
           "max": 5,
@@ -4348,8 +4412,8 @@
       "nome": "Tênis de Mesa Feminino Cat. C",
       "grupo": null,
       "tipo": "grupos",
-      "status": "aguardando",
-      "seed": null,
+      "status": "sorteado",
+      "seed": "ae00d5ebcad50711",
       "anfitriaoId": 621,
       "participantes": [
         {
@@ -4427,8 +4491,34 @@
           "posicao": 8
         }
       ],
-      "cabecasPids": [],
-      "resultado": null,
+      "cabecasPids": [
+        586,
+        437
+      ],
+      "resultado": {
+        "grupos": [
+          {
+            "letra": "A",
+            "participantes": [
+              586,
+              182,
+              70,
+              443
+            ]
+          },
+          {
+            "letra": "B",
+            "participantes": [
+              437,
+              111,
+              491,
+              621
+            ]
+          }
+        ],
+        "regra_id": 598,
+        "classificados_por_grupo": 2
+      },
       "mensagens_inscritos": [
         {
           "max": 5,
@@ -4455,8 +4545,8 @@
       "nome": "Tênis de Mesa Masculino Cat.A",
       "grupo": null,
       "tipo": "grupos",
-      "status": "aguardando",
-      "seed": null,
+      "status": "sorteado",
+      "seed": "498aca2fa29a42aa",
       "anfitriaoId": 621,
       "participantes": [
         {
@@ -4559,8 +4649,49 @@
           "posicao": 8
         }
       ],
-      "cabecasPids": [],
-      "resultado": null,
+      "cabecasPids": [
+        103,
+        75
+      ],
+      "resultado": {
+        "grupos": [
+          {
+            "letra": "A",
+            "participantes": [
+              103,
+              603,
+              269
+            ]
+          },
+          {
+            "letra": "B",
+            "participantes": [
+              75,
+              125,
+              288,
+              43
+            ]
+          },
+          {
+            "letra": "C",
+            "participantes": [
+              216,
+              437,
+              26
+            ]
+          },
+          {
+            "letra": "D",
+            "participantes": [
+              330,
+              567,
+              48
+            ]
+          }
+        ],
+        "regra_id": 603,
+        "classificados_por_grupo": 2
+      },
       "mensagens_inscritos": [
         {
           "max": 5,
@@ -4587,8 +4718,8 @@
       "nome": "Tênis de Mesa Masculino Cat. B",
       "grupo": null,
       "tipo": "grupos",
-      "status": "aguardando",
-      "seed": null,
+      "status": "sorteado",
+      "seed": "277b674e28bded9c",
       "anfitriaoId": 621,
       "participantes": [
         {
@@ -4696,8 +4827,51 @@
           "posicao": 8
         }
       ],
-      "cabecasPids": [],
-      "resultado": null,
+      "cabecasPids": [
+        586,
+        495,
+        448
+      ],
+      "resultado": {
+        "grupos": [
+          {
+            "letra": "A",
+            "participantes": [
+              586,
+              547,
+              567
+            ]
+          },
+          {
+            "letra": "B",
+            "participantes": [
+              495,
+              437,
+              67,
+              394
+            ]
+          },
+          {
+            "letra": "C",
+            "participantes": [
+              448,
+              88,
+              111,
+              8
+            ]
+          },
+          {
+            "letra": "D",
+            "participantes": [
+              562,
+              75,
+              581
+            ]
+          }
+        ],
+        "regra_id": 604,
+        "classificados_por_grupo": 2
+      },
       "mensagens_inscritos": [
         {
           "max": 5,
@@ -4724,8 +4898,8 @@
       "nome": "Tênis de Mesa Masculino Cat. C",
       "grupo": null,
       "tipo": "grupos",
-      "status": "aguardando",
-      "seed": null,
+      "status": "sorteado",
+      "seed": "03fef163f8c0a3c8",
       "anfitriaoId": 621,
       "participantes": [
         {
@@ -4813,8 +4987,42 @@
           "posicao": 8
         }
       ],
-      "cabecasPids": [],
-      "resultado": null,
+      "cabecasPids": [
+        437,
+        277,
+        70
+      ],
+      "resultado": {
+        "grupos": [
+          {
+            "letra": "A",
+            "participantes": [
+              437,
+              49,
+              148
+            ]
+          },
+          {
+            "letra": "B",
+            "participantes": [
+              277,
+              48,
+              403,
+              586
+            ]
+          },
+          {
+            "letra": "C",
+            "participantes": [
+              70,
+              75,
+              448
+            ]
+          }
+        ],
+        "regra_id": 600,
+        "classificados_por_grupo": 2
+      },
       "mensagens_inscritos": [
         {
           "max": 5,
@@ -4841,8 +5049,8 @@
       "nome": "Tênis Feminino Duplas Cat. A",
       "grupo": null,
       "tipo": "chaves",
-      "status": "aguardando",
-      "seed": null,
+      "status": "sorteado",
+      "seed": "9df1200f52c5af2b",
       "anfitriaoId": 621,
       "participantes": [
         {
@@ -4893,8 +5101,67 @@
           "posicao": 5
         }
       ],
-      "cabecasPids": [],
-      "resultado": null,
+      "cabecasPids": [
+        448,
+        586,
+        17
+      ],
+      "resultado": {
+        "size": 5,
+        "slots": [
+          448,
+          309,
+          561,
+          17,
+          586
+        ],
+        "byePositions": [
+          1
+        ],
+        "matchesGraph": {
+          "final": "J5",
+          "matches": [
+            {
+              "id": "J1",
+              "top": "P2",
+              "round": 1,
+              "bottom": "P3"
+            },
+            {
+              "id": "J2",
+              "top": "V:B1",
+              "round": 2,
+              "bottom": "V:J1"
+            },
+            {
+              "id": "J3",
+              "top": "P4",
+              "round": 1,
+              "bottom": "P5"
+            },
+            {
+              "id": "J5",
+              "top": "V:J2",
+              "round": 3,
+              "bottom": "V:J3"
+            },
+            {
+              "id": "J4",
+              "top": "L:J2",
+              "round": 3,
+              "bottom": "L:J3"
+            },
+            {
+              "id": "B1",
+              "top": "P1",
+              "round": 1,
+              "bottom": "BYE"
+            }
+          ],
+          "thirdPlace": "J4"
+        },
+        "metadesIgnoradas": []
+      },
       "mensagens_inscritos": [
         {
           "max": 1,
